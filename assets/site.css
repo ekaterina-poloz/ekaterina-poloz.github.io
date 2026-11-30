@@ -288,7 +288,7 @@ mark {
   background: var(--grad);
 }
 
-.step .sub b { box-shadow: inset 0 -0.38em 0 rgba(24, 168, 255, 0.2); }
+.step .sub b { background: linear-gradient(transparent 62%, rgba(24, 168, 255, 0.2) 62%); }
 
 .to-step2 { align-items: flex-start; padding: 18px 18px 20px; }
 .to-step2 svg { margin-top: 3px; }
@@ -388,6 +388,136 @@ mark {
 }
 
 .gift + .cta { margin-top: 14px; }
+
+/* ---------- Страница лид-магнита (шапка профиля) ---------- */
+/* Компоновка по образцу analytics.iteducation.pro: шапка с кнопкой, плашка, заголовок с акцентом,
+   обложка урока, большая кнопка со стрелкой, «на уроке разберём». Оформление наше. */
+
+html:has(.lm-page), .lm-page { background: #fff; }
+
+.lm-top { padding: 12px 0; }
+.lm-top-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.brand b { display: block; font-size: 20px; font-weight: 600; letter-spacing: -0.04em; line-height: 1.1; }
+.brand span { display: block; margin-top: 3px; font-size: 12.5px; line-height: 1.25; font-weight: 500; color: var(--blue); max-width: 190px; }
+
+.btn-sm {
+  flex: none;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  padding: 12px 18px;
+  border-radius: 999px;
+  border: 1.5px solid var(--blue);
+  color: var(--blue);
+  background: #fff;
+  transition: background 0.15s, color 0.15s;
+}
+.btn-sm:hover { background: var(--blue); color: #fff; }
+
+.lm { padding-top: 6px; padding-bottom: 18px; }
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: var(--card);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.badge i { width: 9px; height: 9px; border-radius: 50%; background: var(--grad); }
+
+.lm h1 {
+  margin-top: 16px;
+  font-size: clamp(27px, 7.7vw, 60px);
+  line-height: 1.06;
+  letter-spacing: -0.05em;
+  white-space: normal;
+}
+
+.lm-sub { margin-top: 10px; font-size: clamp(16px, 1.6vw, 21px); line-height: 1.4; font-weight: 500; color: var(--text); text-wrap: balance; }
+
+.cover {
+  position: relative;
+  display: block;
+  margin-top: 16px;
+  aspect-ratio: 16 / 9;
+  border-radius: 24px;
+  overflow: hidden;
+  background: rgb(228, 226, 223);
+  text-decoration: none;
+}
+.cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+.play {
+  position: absolute;
+  z-index: 2;
+  left: 14px;
+  bottom: 14px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: var(--grad);
+  box-shadow: 0 4px 14px rgba(11, 11, 11, 0.22);
+  transition: transform 0.15s;
+}
+.play svg { width: 26px; height: 26px; margin-left: 3px; }
+.cover:hover .play { transform: scale(1.05); }
+
+.len {
+  position: absolute;
+  z-index: 2;
+  left: 12px;
+  top: 12px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #fff;
+  background: rgba(11, 11, 11, 0.55);
+}
+
+.lm-cta { margin-top: 16px; }
+
+.btn-arrow { display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; padding: 14px 14px 14px 26px; border-radius: 999px; }
+.btn-arrow span { flex: 1; text-align: center; padding-left: 34px; }
+.btn-arrow i { flex: none; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: #fff; }
+.btn-arrow svg { width: 22px; height: 22px; fill: none; stroke: var(--blue); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+
+.lm-cta .cta-note { margin-top: 8px; max-width: none; text-align: center; font-size: 14px; line-height: 1.3; }
+
+.agenda { margin-top: 18px; }
+.agenda h2 { font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--blue); }
+.agenda .checks { margin-top: 8px; }
+.agenda .checks li { padding: 6px 0 6px 34px; font-size: 16px; line-height: 1.35; }
+.agenda .checks li::before { top: 7px; }
+
+@media (min-width: 900px) {
+  .lm-top .wrap, .lm.wrap { max-width: 1180px; }
+  .lm { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 560px); column-gap: 64px; align-items: start; padding-top: 22px; padding-bottom: 36px; }
+  .lm-text { grid-column: 1; grid-row: 1; }
+  .lm-cta { grid-column: 1; grid-row: 2; margin-top: 22px; }
+  .lm-cta .btn { width: auto; }
+  .lm-cta .cta-note { text-align: left; }
+  .cover { grid-column: 2; grid-row: 1 / span 2; margin-top: 8px; border-radius: 28px; align-self: center; }
+  .lm h1 { font-size: clamp(44px, 4.4vw, 62px); }
+  .lm-sub { font-size: 20px; }
+
+  /* «На уроке разберём»: ряд из подписи и трёх карточек, как на образце */
+  .agenda { grid-column: 1 / -1; grid-row: 3; margin-top: 30px; display: grid; grid-template-columns: 200px repeat(3, 1fr); gap: 14px; align-items: stretch; }
+  .agenda h2 { display: flex; align-items: center; padding: 0 20px; border-radius: 18px; background: var(--card); font-size: 14px; }
+  .agenda .checks { display: contents; }
+  .agenda .checks li { display: flex; align-items: center; padding: 18px 20px 18px 66px; border: 1px solid rgb(201, 210, 220); border-radius: 18px; font-size: 17px; line-height: 1.3; font-weight: 500; position: relative; }
+  .agenda .checks li::before { left: 20px; top: 50%; margin-top: -14px; width: 28px; height: 28px; background-size: 15px; }
+}
 
 /* ---------- Широкие экраны ---------- */
 

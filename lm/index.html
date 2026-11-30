@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Бесплатный видеоурок от Кати Полоз</title>
+<meta name="description" content="Бесплатный видеоурок Кати Полоз: как с нуля освоить профессию онлайн-ассистента и выйти на доход от 70.000 рублей за 2 месяца.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Бесплатный видеоурок от Кати Полоз">
+<meta property="og:description" content="Как с нуля освоить профессию онлайн-ассистента и выйти на доход от 70.000 рублей за 2 месяца.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="lm-page">
+
+<header class="lm-top">
+  <div class="wrap lm-top-in">
+    <div class="brand">
+      <b>Катя Полоз</b>
+      <span>Бизнес-ассистент и&nbsp;бизнес-координатор</span>
+    </div>
+    <a class="btn-sm" id="go-head" href="#" data-goal="lm_click_header" rel="noopener">Смотреть урок</a>
+  </div>
+</header>
+
+<main class="wrap lm">
+  <div class="lm-text">
+    <p class="badge"><i aria-hidden="true"></i>Бесплатный видеоурок</p>
+    <h1>Как с&nbsp;нуля освоить профессию онлайн-ассистента и&nbsp;<span class="grad-text">выйти на&nbsp;доход от&nbsp;70.000&nbsp;₽ за&nbsp;2&nbsp;месяца</span></h1>
+    <p class="lm-sub">Даже без опыта. Можно с&nbsp;декретом или учёбой</p>
+  </div>
+
+  <a class="cover" id="go-cover" href="#" data-goal="lm_click_cover" rel="noopener" aria-label="Смотреть бесплатный урок">
+    <img src="../assets/video-cover.jpg" alt="Кадр из видеоурока Кати Полоз" width="1280" height="720">
+    <span class="play" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+    </span>
+    <span class="len">Видеоурок, 17&nbsp;минут</span>
+  </a>
+
+  <div class="lm-cta">
+    <a class="btn btn-arrow" id="go-top" href="#" data-goal="lm_click_top" rel="noopener">
+      <span>Смотреть бесплатный урок</span>
+      <i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>
+    </a>
+  </div>
+
+  <div class="agenda">
+    <h2>На&nbsp;уроке разберём</h2>
+    <ul class="checks">
+      <li>Чем занимается бизнес-ассистент</li>
+      <li>4&nbsp;шага: как выйти на&nbsp;стабильный доход</li>
+      <li>Как совмещать с&nbsp;декретом или учёбой</li>
+    </ul>
+  </div>
+</main>
+
+<script>
+/* ===== Настройки страницы ===== */
+var CONFIG = {
+  // Имя Telegram-бота, который проверяет подписку и выдаёт урок (без @).
+  // ВАЖНО: пока пусто, кнопки никуда не ведут. Имя бота не названо (вопрос 29).
+  bot: '',
+  // Код источника по умолчанию, если в адресе нет меток (до 64 знаков: буквы, цифры, _ и -)
+  defaultStart: 'site_bio',
+  // Счётчик Яндекс.Метрики (число). Пусто: счётчик не подключается.
+  metrikaId: ''
+};
+
+/* ===== Метки ===== */
+(function () {
+  var KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'src'];
+  var store = {};
+  try { store = JSON.parse(sessionStorage.getItem('poloz_labels') || '{}'); } catch (e) {}
+
+  var q = new URLSearchParams(location.search);
+  KEYS.forEach(function (k) { if (q.get(k)) store[k] = q.get(k).slice(0, 80); });
+  try { sessionStorage.setItem('poloz_labels', JSON.stringify(store)); } catch (e) {}
+
+  // параметр запуска бота: src из адреса, иначе site_<источник>_<канал>, иначе по умолчанию
+  var code = store.src ||
+    ('site_' + [store.utm_source, store.utm_medium].filter(Boolean).join('_'));
+  if (code === 'site_') code = CONFIG.defaultStart;
+  code = code.replace(/[^A-Za-z0-9_\-]/g, '').slice(0, 64) || CONFIG.defaultStart;
+
+  var url = CONFIG.bot ? 'https://t.me/' + CONFIG.bot + '?start=' + encodeURIComponent(code) : '#';
+  ['go-head', 'go-cover', 'go-top'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.href = url;
+    if (!CONFIG.bot) el.addEventListener('click', function (e) { e.preventDefault(); });
+  });
+
+  if (CONFIG.metrikaId) {
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t); a = e.getElementsByTagName(t)[0]; k.async = 1; k.src = r; a.parentNode.insertBefore(k, a);
+    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js', 'ym');
+    ym(CONFIG.metrikaId, 'init', { clickmap: true, trackLinks: true, accurateTrackBounce: true, params: store });
+  }
+
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('[data-goal]');
+    if (!el) return;
+    var goal = el.getAttribute('data-goal');
+    if (window.ym && CONFIG.metrikaId) ym(CONFIG.metrikaId, 'reachGoal', goal, store);
+    if (window.dataLayer) window.dataLayer.push({ event: goal, labels: store });
+  });
+})();
+</script>
+</body>
+</html>
