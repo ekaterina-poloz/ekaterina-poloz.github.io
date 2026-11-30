@@ -355,19 +355,6 @@ mark {
 .inside .checks li { padding: 8px 0 8px 34px; font-size: clamp(17px, 1.5vw, 19px); line-height: 1.4; }
 .inside .checks li::before { top: 9px; background-color: #fff; }
 
-.faq {
-  margin-top: 22px;
-  padding: 16px 18px;
-  border-radius: 16px;
-  background: var(--card);
-  font-size: 16px;
-  line-height: 1.45;
-  color: var(--text);
-  text-wrap: pretty;
-}
-
-.faq b { color: var(--ink); font-weight: 600; }
-
 /* ---------- Широкие экраны ---------- */
 
 @media (min-width: 760px) {
