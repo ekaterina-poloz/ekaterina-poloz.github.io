@@ -349,13 +349,13 @@ mark {
   margin-top: 24px;
   padding: 14px 16px 16px;
   border-radius: 18px;
-  /* красный перелив, по направлению как у синей кнопки */
-  background: linear-gradient(90deg, #c4102f 0%, #d8232f 55%, #dc3530 100%);
-  color: #fff;
+  border: 1px solid rgba(45, 107, 255, 0.2);
+  background: linear-gradient(135deg, rgba(45, 107, 255, 0.06) 0%, rgba(18, 214, 196, 0.12) 100%);
 }
 
 .gift-head { display: flex; align-items: center; gap: 10px; }
 
+/* красная подложка иконки с переливом, по направлению как у кнопки */
 .gift-icon {
   flex: none;
   width: 30px;
@@ -364,7 +364,7 @@ mark {
   display: grid;
   place-items: center;
   color: #fff;
-  background: rgba(255, 255, 255, 0.22);
+  background: linear-gradient(90deg, #c4102f 0%, #d8232f 55%, #ee4b3a 100%);
 }
 
 .gift-icon svg { width: 18px; height: 18px; }
@@ -374,7 +374,7 @@ mark {
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.92);
+  color: var(--muted);
 }
 
 .gift-title {
@@ -383,7 +383,7 @@ mark {
   font-weight: 500;
   letter-spacing: -0.01em;
   line-height: 1.35;
-  color: #fff;
+  color: var(--ink);
   text-wrap: pretty;
 }
 
