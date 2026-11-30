@@ -415,7 +415,7 @@ html:has(.lm-page), .lm-page { background: #fff; }
 }
 .btn-sm:hover { background: var(--blue); color: #fff; }
 
-.lm { padding-top: 6px; padding-bottom: 18px; }
+.lm { padding-top: 22px; padding-bottom: 20px; }
 
 .badge {
   display: inline-flex;
@@ -502,7 +502,7 @@ html:has(.lm-page), .lm-page { background: #fff; }
 
 @media (min-width: 900px) {
   .lm-top .wrap, .lm.wrap { max-width: 1180px; }
-  .lm { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 560px); column-gap: 64px; align-items: start; padding-top: 22px; padding-bottom: 36px; }
+  .lm { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 560px); column-gap: 64px; align-items: start; padding-top: 44px; padding-bottom: 36px; }
   .lm-text { grid-column: 1; grid-row: 1; }
   .lm-cta { grid-column: 1; grid-row: 2; margin-top: 22px; }
   .lm-cta .btn { width: auto; }
