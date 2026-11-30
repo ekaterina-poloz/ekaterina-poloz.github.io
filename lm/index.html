@@ -53,6 +53,10 @@
 var CONFIG = {
   // Имя Telegram-бота, который проверяет подписку и выдаёт урок (без @).
   bot: 'katya_poloz_bot',
+  // Ссылка на автоматизацию (воронку) в сервисе бота. Если заполнена, кнопки ведут по ней, а не прямо в бота:
+  // так под каждую воронку своя ссылка. В ссылке можно оставить {code}, туда подставится метка источника
+  // (например site_ig_bio). Пусто: кнопки ведут в бота с параметром запуска.
+  link: '',
   // Код источника по умолчанию, если в адресе нет меток (до 64 знаков: буквы, цифры, _ и -)
   defaultStart: 'site_bio',
   // Счётчик Яндекс.Метрики (число). Пусто: счётчик не подключается.
@@ -75,12 +79,14 @@ var CONFIG = {
   if (code === 'site_') code = CONFIG.defaultStart;
   code = code.replace(/[^A-Za-z0-9_\-]/g, '').slice(0, 64) || CONFIG.defaultStart;
 
-  var url = CONFIG.bot ? 'https://t.me/' + CONFIG.bot + '?start=' + encodeURIComponent(code) : '#';
+  var url = CONFIG.link
+    ? CONFIG.link.replace('{code}', encodeURIComponent(code))
+    : (CONFIG.bot ? 'https://t.me/' + CONFIG.bot + '?start=' + encodeURIComponent(code) : '#');
   ['go-cover', 'go-top'].forEach(function (id) {
     var el = document.getElementById(id);
     if (!el) return;
     el.href = url;
-    if (!CONFIG.bot) el.addEventListener('click', function (e) { e.preventDefault(); });
+    if (url === '#') el.addEventListener('click', function (e) { e.preventDefault(); });
   });
 
   if (CONFIG.metrikaId) {
