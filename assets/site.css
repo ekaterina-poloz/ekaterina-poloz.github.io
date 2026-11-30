@@ -1,0 +1,420 @@
+/* Стиль сайта Екатерины Полоз: повторяет https://ekaterina-poloz.github.io/
+   (Inter Tight, серый фон, белые скруглённые блоки, плотные заголовки, синий→бирюзовый градиент кнопки) */
+
+:root {
+  --bg: #eeeeee;
+  --ink: #0b0b0b;
+  --text: #3a4150;
+  --muted: #5d6675;
+  --line: #e1e8ef;
+  --card: #f3f6fa;
+  --blue: #2d6bff;
+  --sky: #18a8ff;
+  --teal: #12d6c4;
+  --grad: linear-gradient(90deg, #2d6bff 0%, #18a8ff 52%, #12d6c4 100%);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { background: var(--bg); scroll-behavior: smooth; }
+
+body {
+  font-family: "Inter Tight", system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.45;
+}
+
+a { color: inherit; }
+
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+
+.grad-text {
+  background-image: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 600;
+}
+
+/* ---------- Верх ---------- */
+
+.hero {
+  background: #fff;
+  border-radius: 0 0 32px 32px;
+  padding: 32px 0 36px;
+}
+
+.kicker { font-size: clamp(16px, 1.5vw, 19px); color: var(--muted); }
+
+h1 {
+  margin-top: 12px;
+  font-size: clamp(36px, 10.4vw, 80px);
+  line-height: 1.02;
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+
+.lead {
+  margin-top: 20px;
+  max-width: 640px;
+  font-size: clamp(18px, 1.7vw, 23px);
+  line-height: 1.38;
+  color: var(--text);
+  text-wrap: pretty;
+}
+
+.steps-nav { margin-top: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+.steps-nav a {
+  display: block;
+  text-decoration: none;
+  border: 1px solid rgb(201, 210, 220);
+  border-radius: 16px;
+  padding: 14px 16px 16px;
+  background: #fff;
+  transition: border-color 0.15s, transform 0.15s;
+}
+
+.steps-nav a:hover { border-color: var(--blue); }
+.steps-nav a:active { transform: scale(0.99); }
+
+.steps-nav span {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.steps-nav b {
+  display: block;
+  margin-top: 6px;
+  font-size: 19px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+/* ---------- Блоки шагов ---------- */
+
+.step {
+  margin-top: 12px;
+  background: #fff;
+  border-radius: 32px;
+  padding: 28px 20px 30px;
+  scroll-margin-top: 12px;
+}
+
+.step-label {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.step h2 {
+  margin-top: 14px;
+  font-size: clamp(32px, 8.6vw, 60px);
+  line-height: 1.02;
+  font-weight: 600;
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+
+.step .sub {
+  margin-top: 14px;
+  max-width: 600px;
+  font-size: clamp(17px, 1.5vw, 20px);
+  line-height: 1.4;
+  color: var(--text);
+  text-wrap: pretty;
+}
+
+.step .sub b { color: var(--ink); font-weight: 600; }
+
+/* ---------- Плеер ---------- */
+
+.player {
+  margin-top: 24px;
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #0b0b0b;
+}
+
+.player iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.player-note {
+  margin-top: 16px;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+.to-step2 {
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: var(--card);
+  text-decoration: none;
+  font-size: 17px;
+  line-height: 1.3;
+  font-weight: 500;
+}
+
+.to-step2 svg { flex: none; width: 22px; height: 22px; stroke: var(--blue); fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- Кнопка ---------- */
+
+.btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  text-decoration: none;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 1.25;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--grad);
+  border: 0;
+  border-radius: 12px;
+  padding: 22px 18px;
+  cursor: pointer;
+  transition: filter 0.15s, transform 0.15s;
+}
+
+.btn:hover { filter: brightness(1.06); }
+.btn:active { transform: scale(0.99); }
+
+.cta { margin-top: 26px; }
+
+.cta-note {
+  margin: 14px auto 0;
+  max-width: 460px;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--muted);
+  text-wrap: balance;
+}
+
+.cta-note a { color: var(--blue); text-underline-offset: 2px; }
+
+/* ---------- Что дальше ---------- */
+
+.next { margin-top: 30px; border-top: 1px solid var(--line); padding-top: 24px; }
+
+.next h3 {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.next ol { list-style: none; margin-top: 8px; counter-reset: s; }
+
+.next li {
+  counter-increment: s;
+  position: relative;
+  padding: 16px 0 16px 46px;
+  border-bottom: 1px solid var(--line);
+}
+
+.next li:last-child { border-bottom: 0; padding-bottom: 0; }
+
+.next li::before {
+  content: counter(s);
+  position: absolute;
+  left: 0;
+  top: 16px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--blue);
+  background: var(--card);
+}
+
+.next li:last-child::before { top: 16px; }
+
+.next li b { display: block; font-size: 19px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; }
+
+.next li span { display: block; margin-top: 4px; font-size: 16px; line-height: 1.45; color: var(--text); text-wrap: pretty; }
+
+/* ---------- Автор ---------- */
+
+.author {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border-radius: 32px;
+  padding: 18px;
+}
+
+.author img {
+  flex: none;
+  width: 84px;
+  height: 84px;
+  border-radius: 24px;
+  object-fit: cover;
+  object-position: 50% 20%;
+  background: rgb(228, 226, 223);
+}
+
+.author-label { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+.author b { display: block; margin-top: 6px; font-size: 24px; font-weight: 600; letter-spacing: -0.04em; line-height: 1.05; }
+.author span.role { display: block; margin-top: 4px; font-size: 15px; color: var(--text); line-height: 1.3; }
+
+footer { padding: 28px 0 40px; text-align: center; font-size: 14px; color: var(--text); }
+
+/* ---------- Оформление текста ---------- */
+
+/* выделение ключевых фраз маркером */
+mark {
+  color: var(--ink);
+  font-weight: 600;
+  background: linear-gradient(transparent 60%, rgba(24, 168, 255, 0.26) 60%, rgba(24, 168, 255, 0.26) 92%, transparent 92%);
+  padding: 0 2px;
+  margin: 0 -2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* подпись шага с номером */
+.step-label { display: inline-flex; align-items: center; gap: 10px; }
+
+.step-label i {
+  font-style: normal;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+  letter-spacing: 0;
+  color: #fff;
+  background: var(--grad);
+}
+
+.step .sub b { box-shadow: inset 0 -0.38em 0 rgba(24, 168, 255, 0.2); }
+
+.to-step2 b { font-weight: 600; }
+
+/* как выглядит готовое сообщение */
+.msg { margin: 26px 0 0; padding: 18px 18px 20px; border-radius: 22px; background: var(--card); }
+
+.msg figcaption {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.bubble {
+  position: relative;
+  margin-top: 12px;
+  margin-left: auto;
+  max-width: 92%;
+  padding: 13px 16px 14px;
+  border-radius: 20px 20px 6px 20px;
+  background: var(--grad);
+  color: #fff;
+  font-size: 17px;
+  line-height: 1.4;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.msg + .cta { margin-top: 18px; }
+
+/* плашки формата созвона */
+.next .tags { list-style: none; margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+
+.next .tags li {
+  position: static;
+  counter-increment: none;
+  padding: 7px 13px;
+  border: 1px solid rgb(201, 210, 220);
+  border-radius: 999px;
+  background: #fff;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.next .tags li::before { content: none; }
+
+/* что будет на созвоне */
+.next .plan-intro { margin-top: 16px; font-weight: 600; color: var(--ink); }
+
+.next .checks { list-style: none; margin: 8px 0 0; }
+
+.next .checks li {
+  counter-increment: none;
+  position: relative;
+  padding: 5px 0 5px 32px;
+  border: 0;
+  font-size: 17px;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.next .checks li:last-child { padding-bottom: 5px; }
+
+.next .checks li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232d6bff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center / 13px no-repeat;
+  display: block;
+  font-size: 0;
+}
+
+/* ---------- Широкие экраны ---------- */
+
+@media (min-width: 760px) {
+  .hero { padding: 56px 0 52px; }
+  .steps-nav { max-width: 520px; }
+  .step { padding: 44px 44px 48px; border-radius: 36px; }
+  .btn { width: auto; min-width: 380px; margin: 0 auto; padding: 24px 44px; font-size: 18px; }
+  .cta { text-align: left; }
+  .cta .btn { margin: 0; }
+  .cta-note { margin-left: 0; text-align: left; }
+  .author { padding: 24px 28px; }
+  .author img { width: 104px; height: 104px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
