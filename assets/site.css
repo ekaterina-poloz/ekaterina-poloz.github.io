@@ -343,22 +343,6 @@ mark {
 }
 
 
-/* ---------- Что в видео (верх страницы) ---------- */
-
-.inside { margin-top: 28px; padding: 22px 20px 20px; border-radius: 24px; background: var(--card); }
-
-.inside-title {
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-.inside .checks { margin-top: 10px; }
-.inside .checks li { padding: 8px 0 8px 34px; font-size: clamp(17px, 1.5vw, 19px); line-height: 1.4; }
-.inside .checks li::before { top: 9px; background-color: #fff; }
-
 /* ---------- Широкие экраны ---------- */
 
 @media (min-width: 760px) {
