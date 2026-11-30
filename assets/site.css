@@ -65,38 +65,6 @@ h1 {
   text-wrap: pretty;
 }
 
-.steps-nav { margin-top: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-
-.steps-nav a {
-  display: block;
-  text-decoration: none;
-  border: 1px solid rgb(201, 210, 220);
-  border-radius: 16px;
-  padding: 14px 16px 16px;
-  background: #fff;
-  transition: border-color 0.15s, transform 0.15s;
-}
-
-.steps-nav a:hover { border-color: var(--blue); }
-.steps-nav a:active { transform: scale(0.99); }
-
-.steps-nav span {
-  display: block;
-  font-size: 12px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-.steps-nav b {
-  display: block;
-  margin-top: 6px;
-  font-size: 19px;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-  line-height: 1.2;
-}
-
 /* ---------- Блоки шагов ---------- */
 
 .step {
@@ -232,16 +200,16 @@ h1 {
 
 .next ol { list-style: none; margin-top: 8px; counter-reset: s; }
 
-.next li {
+.next ol > li {
   counter-increment: s;
   position: relative;
   padding: 16px 0 16px 46px;
   border-bottom: 1px solid var(--line);
 }
 
-.next li:last-child { border-bottom: 0; padding-bottom: 0; }
+.next ol > li:last-child { border-bottom: 0; padding-bottom: 0; }
 
-.next li::before {
+.next ol > li::before {
   content: counter(s);
   position: absolute;
   left: 0;
@@ -257,11 +225,11 @@ h1 {
   background: var(--card);
 }
 
-.next li:last-child::before { top: 16px; }
 
-.next li b { display: block; font-size: 19px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; }
 
-.next li span { display: block; margin-top: 4px; font-size: 16px; line-height: 1.45; color: var(--text); text-wrap: pretty; }
+.next ol > li > b { display: block; font-size: 19px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; }
+
+.next ol > li > span { display: block; margin-top: 4px; font-size: 16px; line-height: 1.45; color: var(--text); text-wrap: pretty; }
 
 /* ---------- Автор ---------- */
 
@@ -324,40 +292,10 @@ mark {
 
 .to-step2 b { font-weight: 600; }
 
-/* как выглядит готовое сообщение */
-.msg { margin: 26px 0 0; padding: 18px 18px 20px; border-radius: 22px; background: var(--card); }
-
-.msg figcaption {
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-.bubble {
-  position: relative;
-  margin-top: 12px;
-  margin-left: auto;
-  max-width: 92%;
-  padding: 13px 16px 14px;
-  border-radius: 20px 20px 6px 20px;
-  background: var(--grad);
-  color: #fff;
-  font-size: 17px;
-  line-height: 1.4;
-  font-weight: 500;
-  overflow-wrap: anywhere;
-}
-
-.msg + .cta { margin-top: 18px; }
-
 /* плашки формата созвона */
-.next .tags { list-style: none; margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tags { list-style: none; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
 
-.next .tags li {
-  position: static;
-  counter-increment: none;
+.tags li {
   padding: 7px 13px;
   border: 1px solid rgb(201, 210, 220);
   border-radius: 999px;
@@ -368,15 +306,14 @@ mark {
   color: var(--ink);
 }
 
-.next .tags li::before { content: none; }
+.tags li::before { content: none; }
 
 /* что будет на созвоне */
-.next .plan-intro { margin-top: 16px; font-weight: 600; color: var(--ink); }
+.plan-intro { margin-top: 16px; font-weight: 600; color: var(--ink); }
 
-.next .checks { list-style: none; margin: 8px 0 0; }
+.checks { list-style: none; margin: 8px 0 0; }
 
-.next .checks li {
-  counter-increment: none;
+.checks li {
   position: relative;
   padding: 5px 0 5px 32px;
   border: 0;
@@ -385,9 +322,10 @@ mark {
   color: var(--ink);
 }
 
-.next .checks li:last-child { padding-bottom: 5px; }
+.checks li:last-child { padding-bottom: 5px; }
+.checks li b { font-weight: 600; }
 
-.next .checks li::before {
+.checks li::before {
   content: "";
   position: absolute;
   left: 0;
@@ -400,11 +338,40 @@ mark {
   font-size: 0;
 }
 
+
+/* ---------- Что в видео (верх страницы) ---------- */
+
+.inside { margin-top: 28px; padding: 22px 20px 20px; border-radius: 24px; background: var(--card); }
+
+.inside-title {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.inside .checks { margin-top: 10px; }
+.inside .checks li { padding: 8px 0 8px 34px; font-size: clamp(17px, 1.5vw, 19px); line-height: 1.4; }
+.inside .checks li::before { top: 9px; background-color: #fff; }
+
+.faq {
+  margin-top: 22px;
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: var(--card);
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--text);
+  text-wrap: pretty;
+}
+
+.faq b { color: var(--ink); font-weight: 600; }
+
 /* ---------- Широкие экраны ---------- */
 
 @media (min-width: 760px) {
   .hero { padding: 56px 0 52px; }
-  .steps-nav { max-width: 520px; }
   .step { padding: 44px 44px 48px; border-radius: 36px; }
   .btn { width: auto; min-width: 380px; margin: 0 auto; padding: 24px 44px; font-size: 18px; }
   .cta { text-align: left; }
