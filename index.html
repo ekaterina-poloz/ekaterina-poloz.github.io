@@ -389,14 +389,11 @@
   .support h2{font-size:clamp(38px,10vw,72px);line-height:1.02;font-weight:600;letter-spacing:-.05em;text-wrap:balance;max-width:900px}
   .sup-grid{margin-top:34px;display:grid;grid-template-columns:1fr;gap:12px}
   .support .fmt-note{color:#4f5766}
-  .job-list{list-style:none;margin-top:18px;display:grid;gap:10px}
-  .job-list li{border-radius:18px;background:#f1f2f4;padding:14px 16px;font-size:16px;line-height:1.35;font-weight:500;color:#1d2733}
   @media (min-width:960px){
     .support{padding:160px 0 110px}
     .sup-grid{margin-top:48px;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
     .sup-grid .bonus{grid-column:span 2}
     .sup-grid .bonus-wide{grid-column:1/-1}
-    .job-list{grid-template-columns:repeat(5,minmax(0,1fr))}
     .support .prof-cta{margin-top:64px}
   }
 
@@ -498,20 +495,15 @@
   .who+.life{margin-top:-36px;z-index:1}
   .prof.reasons-sec .reasons{margin-top:34px}
   .learn-sub{margin-top:16px;font-size:clamp(18px,1.7vw,22px);line-height:1.4;color:#4f5766;text-wrap:pretty}
-  .resume .job-list{margin-top:34px}
-  .resume .job-list li{background:#111214;border:1px solid #26292f;color:#fff;padding:20px 20px}
   .cv-title{margin-top:56px;font-size:clamp(24px,2.8vw,38px);line-height:1.1;font-weight:600;letter-spacing:-.04em}
   .resume .cv-title+.cv{margin-top:24px}
   /* помощь с работой белая, чтобы два чёрных блока не шли подряд */
   .resume{background:#fff;color:var(--ink)}
-  .resume .job-list li{background:#eee;border:0;color:var(--ink)}
   .resume .cv{background:#eee}
   .resume .cv-ava,.resume .cv-chips li{background:#fff}
   .resume .cv-top{border-color:#d9dde3}
-  @media (min-width:700px){.resume .job-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media (min-width:960px){
     .who{padding:170px 0 110px}
-    .resume .job-list{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
     .cv-title{margin-top:80px}
   }
   .reason p b{font-weight:700;color:var(--ink)}
@@ -525,6 +517,67 @@
     .how-grid{margin-top:48px;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
     .how{border-radius:46px;padding:46px 46px 50px}
   }
+  .foot .wrap{display:block}
+  .foot-top{display:grid;gap:26px;font-size:16px}
+  .foot b{color:#fff;font-weight:600}
+  .foot a{color:#fff;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+  .foot .foot-links{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+  .foot-copy{margin-top:40px;padding-top:24px;border-top:1px solid #26292f;font-size:14px;text-wrap:pretty}
+  .rass{margin-top:48px;background:#000;color:#fff;border-radius:34px;padding:36px 24px;display:grid;gap:30px}
+  .faq .rass .rass-h{font-size:clamp(46px,8vw,104px);line-height:1.04;font-weight:700;letter-spacing:-.05em;background:var(--grad-light);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content;padding-bottom:.06em}
+  .rass-sub{margin-top:6px;font-size:clamp(22px,2.6vw,36px);line-height:1.15;font-weight:700;letter-spacing:-.03em}
+  .rass-main .btn{margin-top:26px;white-space:normal;font-size:16px;max-width:360px}
+  .rass-list{list-style:none;display:grid;gap:20px;align-content:center}
+  .rass-list li{display:flex;flex-wrap:wrap;column-gap:.28em;position:relative;padding-left:40px;font-size:clamp(17px,1.5vw,20px);line-height:1.4}
+  .rass-list li::before{content:"✓";position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:var(--grad);display:grid;place-items:center;font-size:15px;font-weight:700}
+  .rass-list b{font-weight:700}
+  @media (min-width:900px){
+    .foot-top{grid-template-columns:1.2fr 1fr .8fr 1.2fr;gap:32px}
+    .rass{grid-template-columns:1fr 1fr;padding:64px;border-radius:46px;margin-top:72px;gap:48px;align-items:center}
+  }
+  .formats3{position:relative;z-index:1;background:#eee;color:var(--ink);margin-top:-36px;padding:128px 0 80px;border-radius:0 0 36px 36px}
+  .formats3 .wrap{max-width:1240px}
+  .formats3 h2{font-size:clamp(36px,9.4vw,68px);line-height:1.04;font-weight:600;letter-spacing:-.05em;text-wrap:balance;max-width:900px}
+  .fm-grid{margin-top:28px;display:grid;gap:12px}
+  .fm{display:flex;flex-direction:column;background:#fff;border-radius:34px;padding:30px 24px}
+  .fm-main{background:#000;color:#fff}
+  .fm h3{font-size:clamp(24px,2.3vw,31px);line-height:1.1;font-weight:700;letter-spacing:-.03em;text-wrap:balance}
+  .fm-next{margin-top:14px;font-size:15px;line-height:1.45;opacity:.78;text-wrap:pretty}
+  .fm-next b{font-weight:700}
+  .fm-plus{margin-top:12px;font-size:17px;font-weight:600;opacity:.75}
+  .fm ul{list-style:none;margin:20px 0 28px;padding:0}
+  .fm ul li{position:relative;padding:12px 0 12px 28px;border-top:1px solid rgba(127,127,127,.3);font-size:clamp(17px,1.4vw,19px);line-height:1.35;font-weight:500}
+  .fm ul li::before{content:"✓";position:absolute;left:0;font-weight:700;color:#a8353d}
+  .fm-main ul li::before{color:#e8858b}
+  .fm-btn{margin-top:auto;display:block;text-align:center;text-decoration:none;font-weight:700;font-size:15px;text-transform:uppercase;color:#fff;background:#000;border-radius:12px;padding:18px 12px;transition:filter .15s,transform .15s}
+  .fm-main .fm-btn{background:var(--grad)}
+  .fm-btn:hover{filter:brightness(1.25);transform:translateY(-1px)}
+  @media (min-width:900px){
+    .formats3{padding:160px 0 110px}
+    .fm-grid{margin-top:40px;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    }
+  @media (min-width:1100px){
+    .fm{padding:36px 32px}
+  }
+  .job-cards{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-auto-rows:1fr;gap:10px}
+  .job-cards li{display:grid;grid-template-columns:52px 1fr;column-gap:14px;align-content:start;background:#eee;border-radius:28px;padding:22px 20px}
+  .job-cards i{grid-row:span 2;width:52px;height:52px;display:grid;place-items:center;background:#fff;border-radius:16px;font-style:normal;font-size:25px}
+  .job-cards h3{align-self:center;font-size:clamp(20px,1.8vw,25px);line-height:1.15;font-weight:700;letter-spacing:-.025em;text-wrap:balance}
+  .job-cards p{margin-top:8px;font-size:clamp(16px,1.3vw,18px);line-height:1.45;color:#3f4653;text-wrap:pretty}
+  .job-cards p b{color:var(--ink)}
+  @media (min-width:700px){
+    .job-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .job-cards li{padding:32px 30px;border-radius:34px;column-gap:18px}
+  }
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:20px}
+  .tag{display:inline-block;padding:10px 16px;border-radius:999px;background:#f6dcdf;color:#1c1c1c;font-size:14px;line-height:1.25;font-weight:700}
+  .how,.why-card,.p-stat{display:flex;flex-direction:column;align-items:flex-start}
+  .p-stat .tags{padding-top:14px}
+  .p-stat .tag{display:inline-block;margin:0;padding:8px 12px;border-radius:14px;font-size:12px;line-height:1.25;font-weight:700;color:#1c1c1c}
+  .who-ans{margin-top:18px}
+  .how .who-ans p{margin-top:8px}
+  .mod-shots.mod-shots-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .how .who-rec{align-self:stretch;margin-top:22px;padding-top:20px;border-top:1px solid #e3e5e9}
 </style>
 </head>
 <body>
@@ -539,7 +592,7 @@
       <p class="lead">Освой профессию с&nbsp;нуля за&nbsp;6&nbsp;недель и&nbsp;построй путь к&nbsp;первым 50.000₽ в&nbsp;месяц на&nbsp;удалёнке</p>
       <div class="cta"><div class="cta-in">
         <a data-goal="cta_hero" class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a>
-        <p class="intro">Разберу твою ситуацию лично и&nbsp;покажу, как выйти на&nbsp;первые 50+&nbsp;тысяч</p>
+        <p class="intro"><b>Консультация бесплатная.</b> В&nbsp;переписке разберу твою ситуацию и&nbsp;покажу, как выйти на&nbsp;первые 50+&nbsp;тысяч</p>
       </div></div>
     </div>
 
@@ -608,12 +661,12 @@
       <article class="why-card">
         <span class="n">02</span>
         <h3>Сопровождаю до&nbsp;первого проекта</h3>
-        <p>Резюме, портфолио, отклики и&nbsp;<b>разборы со&nbsp;мной на&nbsp;созвоне раз в&nbsp;две недели</b>: смотрю твою ситуацию и&nbsp;подсказываю, что поменять.</p>
+        <p>Резюме, портфолио, отклики и&nbsp;<b>разборы со&nbsp;мной на&nbsp;созвоне раз в&nbsp;две недели</b>: смотрю твою ситуацию и&nbsp;подсказываю, что поменять.</p><div class="tags"><span class="tag">для тарифа «Со&nbsp;мной»</span></div>
       </article>
       <article class="why-card">
         <span class="n">03</span>
         <h3>Ты&nbsp;не&nbsp;теряешься в&nbsp;потоке</h3>
-        <p><b>По&nbsp;каждому заданию обратная связь</b>, а&nbsp;для вопросов отдельная тема в&nbsp;чате с&nbsp;моими голосовыми ответами.</p>
+        <p><b>По&nbsp;каждому заданию обратная связь</b> от&nbsp;наставницы. На&nbsp;вопросы в&nbsp;чате отвечает она, а&nbsp;в&nbsp;тарифе «Со&nbsp;мной» ещё и&nbsp;я&nbsp;голосовыми.</p>
       </article>
       <article class="why-card">
         <span class="n">04</span>
@@ -635,14 +688,10 @@
     <div class="author-photo"><img src="author-mom.webp?v=1" width="1000" height="1500" alt="Катя Полоз с сыном" loading="lazy"></div>
 
     <ol class="author-list">
-      <li><b class="g">6&nbsp;лет</b> работаю бизнес&#8209;ассистентом удалённо, в&nbsp;офисе за&nbsp;всю жизнь проработала не&nbsp;больше месяца</li>
-      <li>Заработала больше <b class="g">10&nbsp;миллионов рублей</b> за&nbsp;6&nbsp;лет</li>
-      <li>У&nbsp;меня своё агентство по&nbsp;подбору персонала</li>
       <li>Руководила командой ассистентов, потом отделом обучения и&nbsp;два года учила новых сотрудников</li>
       <li>Обучила больше <b class="g">70</b> бизнес&#8209;ассистентов</li>
       <li>До декрета работала на&nbsp;себя и&nbsp;зарабатывала <b class="g">200.000&#8209;250.000₽ в&nbsp;месяц</b> за&nbsp;4&#8209;6&nbsp;часов в&nbsp;день из&nbsp;дома</li>
       <li>Строила систему мотивации для&nbsp;офтальмологической клиники на&nbsp;<b class="g">200&nbsp;сотрудников</b></li>
-      <li>Сейчас я&nbsp;в&nbsp;декрете, работаю 3&#8209;4&nbsp;часа в&nbsp;день и&nbsp;зарабатываю <b class="g">80.000&#8209;120.000₽</b></li>
     </ol>
   </div>
 </section>
@@ -685,7 +734,7 @@
       <div class="reason"><h3><i class="ic">🤖</i>ИИ</h3><p>Нейросети делают черновую работу, решения остаются за&nbsp;тобой, поэтому <b>ты успеваешь больше</b>.</p></div>
     </div>
 
-    <div class="prof-cta"><div class="cta-in"><a data-goal="cta_income" class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a><p class="intro">Разберу твою ситуацию лично и&nbsp;покажу, как выйти на&nbsp;первые 50+&nbsp;тысяч</p></div></div>
+    <div class="prof-cta"><div class="cta-in"><a data-goal="cta_income" class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a><p class="intro"><b>Консультация бесплатная.</b> В&nbsp;переписке разберу твою ситуацию и&nbsp;покажу, как выйти на&nbsp;первые 50+&nbsp;тысяч</p></div></div>
   </div>
 </section>
 
@@ -743,8 +792,8 @@
     <div class="p-stats">
       <div class="p-stat"><b>6&nbsp;недель</b><span>обучения на&nbsp;сопровождении</span></div>
       <div class="p-stat"><b>+1&nbsp;неделя</b><span>предобучения до&nbsp;старта</span></div>
-      <div class="p-stat"><b>3&nbsp;разбора</b><span>со&nbsp;мной на&nbsp;созвоне, раз в&nbsp;две недели</span></div>
-      <div class="p-stat"><b>Сертификат</b><span>именной, после итогового задания</span></div>
+      <div class="p-stat"><b>3&nbsp;разбора</b><span>со&nbsp;мной на&nbsp;созвоне, раз в&nbsp;две недели</span><div class="tags"><span class="tag">для тарифа «Со&nbsp;мной»</span></div></div>
+      <div class="p-stat"><b>Сертификат</b><span>именной, после итогового задания</span><div class="tags"><span class="tag">для тарифа «Со&nbsp;мной»</span></div></div>
     </div>
 
     <div class="mods">
@@ -760,26 +809,26 @@
       <article class="mod">
         <h3><i>Неделя&nbsp;2.</i> Документы, отчёты и&nbsp;презентации</h3>
         <div class="mod-body"><ul class="mod-list"><li>Рабочие таблицы и&nbsp;документы</li><li>Отчёт для&nbsp;руководителя</li><li>Дашборд: все главные цифры на&nbsp;одной странице</li><li>Презентация</li></ul><p class="mod-res"><span>Результат:</span><b>сама собираешь отчёт, дашборд и&nbsp;презентацию</b></p></div>
-        <div class="mod-shots"><img src="duty-3.webp" alt="Отчёт, презентация и дашборд" loading="lazy"><img src="port-3.webp" alt="Отчёт из портфолио" loading="lazy"><img src="port-5.webp" alt="Презентация из портфолио" loading="lazy"></div>
+        <div class="mod-shots"><img src="duty-3.webp" alt="Отчёт, презентация и дашборд" loading="lazy"><img src="port-3.webp" alt="Отчёт из портфолио" loading="lazy"><img src="port-5.webp" alt="Презентация из портфолио" loading="lazy"><img src="port-dash.webp" alt="Дашборд из портфолио" loading="lazy"></div>
       </article>
       <article class="mod">
         <h3><i>Неделя&nbsp;3.</i> Команда, подрядчики и&nbsp;поездки</h3>
         <div class="mod-body"><ul class="mod-list"><li>Контроль задач команды</li><li>Поиск подрядчиков</li><li>Встречи и&nbsp;мероприятия</li><li>Билеты и&nbsp;отели для&nbsp;поездок</li><li>Помощь с&nbsp;наймом</li><li>База знаний для&nbsp;команды</li><li>Настройка нейросетей с&nbsp;экспертами</li></ul><p class="mod-res"><span>Результат:</span><b>берёшь на&nbsp;себя команду, подрядчиков и&nbsp;поездки</b></p></div>
-        <div class="mod-shots"><img src="duty-4.webp" alt="Подрядчики и поездки" loading="lazy"><img src="duty-5.webp" alt="База знаний команды" loading="lazy"><img src="port-6.webp" alt="База знаний из портфолио" loading="lazy"></div>
+        <div class="mod-shots"><img src="duty-4.webp" alt="Подрядчики и поездки" loading="lazy"><img src="duty-5.webp" alt="База знаний команды" loading="lazy"><img src="port-6.webp" alt="База знаний из портфолио" loading="lazy"><img src="skill-ai.webp" alt="Задание для нейросети: план встречи" loading="lazy"></div>
       </article>
       <article class="mod">
         <h3><i>Неделя&nbsp;4.</i> Резюме и&nbsp;портфолио</h3>
-        <div class="mod-body"><ul class="mod-list"><li>Разбор твоего прошлого опыта</li><li>Разбор вакансий</li><li>Резюме по&nbsp;моему шаблону</li><li>Портфолио из&nbsp;6 работ</li><li>Первые отклики</li></ul><p class="mod-res"><span>Результат:</span><b>готовые резюме и&nbsp;портфолио</b></p></div>
+        <div class="mod-body"><ul class="mod-list"><li>Разбор твоего прошлого опыта и&nbsp;полученного на&nbsp;обучении</li><li>Разбор вакансий</li><li>Резюме по&nbsp;моему шаблону</li><li>Портфолио из&nbsp;6 работ</li><li>Первые отклики</li></ul><p class="mod-res"><span>Результат:</span><b>готовые резюме и&nbsp;портфолио</b></p></div>
         <div class="mod-shots"><img src="port-1.webp" alt="Календарь из портфолио" loading="lazy"><img src="port-2.webp" alt="Задачник из портфолио" loading="lazy"><img src="port-3.webp" alt="Отчёт из портфолио" loading="lazy"><img src="port-4.webp?v=2" alt="Регламент из портфолио" loading="lazy"></div>
       </article>
       <article class="mod">
         <h3><i>Недели&nbsp;5&#8209;6.</i> Поиск проекта</h3>
-        <div class="mod-body"><ul class="mod-list"><li>Сколько проектов брать: один, два или&nbsp;три</li><li>Отклики на&nbsp;hh.ru и&nbsp;в&nbsp;телеграм-чатах</li><li>Сопроводительное письмо</li><li>Письма предпринимателям из&nbsp;базы</li><li>Подготовка к&nbsp;собеседованию</li><li>Итоговое задание и&nbsp;сертификат</li></ul><p class="mod-res"><span>Результат:</span><b>идёшь на&nbsp;собеседования</b> и&nbsp;получаешь именной сертификат</p></div>
-        <div class="mod-shots"><img src="skill-search.webp" alt="Вакансия и отклик" loading="lazy"><img src="skill-interview.webp" alt="Собеседование по видеосвязи" loading="lazy"></div>
+        <div class="mod-body"><ul class="mod-list"><li>Сколько проектов брать: один, два или&nbsp;три</li><li>Отклики на&nbsp;hh.ru и&nbsp;в&nbsp;телеграм-чатах</li><li>Сопроводительное письмо</li><li>Письма предпринимателям из&nbsp;базы</li><li>Подготовка к&nbsp;собеседованию</li><li>Итоговое задание и&nbsp;сертификат</li></ul><p class="mod-res"><span>Результат:</span><b>идёшь на&nbsp;собеседования и&nbsp;находишь первый проект</b></p><div class="tags"><span class="tag">сертификат для тарифа «Со&nbsp;мной»</span></div></div>
+        <div class="mod-shots mod-shots-2"><img src="skill-search.webp" alt="Вакансия и отклик" loading="lazy"><img src="skill-interview.webp" alt="Собеседование по видеосвязи" loading="lazy"></div>
       </article>
     </div>
     <p class="program-total">Твои первые 50.000₽ = один проект за&nbsp;50&nbsp;тысяч или два поменьше</p>
-      <div class="prof-cta"><div class="cta-in"><a data-goal="cta_program" class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a><p class="intro">Разберу твою ситуацию лично и&nbsp;покажу, как выйти на&nbsp;первые 50+&nbsp;тысяч</p></div></div>
+      <div class="prof-cta"><div class="cta-in"><a data-goal="cta_program" class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a><p class="intro"><b>Консультация бесплатная.</b> В&nbsp;переписке разберу твою ситуацию и&nbsp;покажу, как выйти на&nbsp;первые 50+&nbsp;тысяч</p></div></div>
   </div>
 </section>
 <section class="support" id="support">
@@ -787,10 +836,10 @@
     <h2>Как проходит обучение?</h2>
     <p class="learn-sub">6&nbsp;недель и&nbsp;неделя предобучения, мини-группа. 1&#8209;1,5&nbsp;часа в&nbsp;день, занимаешься, когда удобно.</p>
     <div class="how-grid">
-      <article class="how"><h3>Уроки и&nbsp;сразу практика</h3><p>Смотришь урок в&nbsp;закрытом Telegram-канале и&nbsp;<b>сразу делаешь задание для портфолио</b>. Одна практическая работа в&nbsp;неделю, а&nbsp;нейросетям с&nbsp;нуля учат приглашённые эксперты.</p></article>
-      <article class="how"><h3>Разборы со&nbsp;мной</h3><p>Раз в&nbsp;две недели разбираю твои <b>задания, резюме, отклики и&nbsp;первые собеседования</b>. Всего 3&nbsp;созвона.</p><p class="how-bonus"><b>Бонус в&nbsp;конце: личный созвон со&nbsp;мной.</b> Разберём твою карьеру и&nbsp;куда расти дальше. Для&nbsp;тех, кто сделал все задания и&nbsp;был на&nbsp;всех разборах.</p></article>
-      <article class="how"><h3>Наставница и&nbsp;чат</h3><p><b>Наставница, моя ученица, проверяет твои задания</b>. В&nbsp;чате потока общаешься с&nbsp;группой и&nbsp;задаёшь вопросы, а&nbsp;отвечаем на&nbsp;них наставница или&nbsp;я.</p></article>
-      <article class="how"><h3>Что остаётся у&nbsp;тебя</h3><p><b>Все уроки навсегда</b> и&nbsp;база ответов на&nbsp;вопросы учениц. Дополнительные уроки: сайты, дизайн, воронки, интерфейсы сервисов. После итогового задания именной сертификат.</p></article>
+      <article class="how"><h3>Уроки и&nbsp;сразу практика</h3><p>Смотришь урок в&nbsp;закрытом Telegram-канале и&nbsp;<b>сразу делаешь задание для портфолио</b>. Нейросетям с&nbsp;нуля учат приглашённые эксперты.</p><div class="tags"><span class="tag">для тарифа «С&nbsp;наставницей»</span><span class="tag">для тарифа «Со&nbsp;мной»</span></div></article>
+      <article class="how"><h3>Разборы со&nbsp;мной</h3><p>Раз в&nbsp;две недели разбираю твои <b>задания, резюме, отклики и&nbsp;первые собеседования</b>. Всего 3&nbsp;созвона.</p><p class="how-bonus"><b>Бонус в&nbsp;конце: личный созвон со&nbsp;мной.</b> Разберём твою карьеру и&nbsp;куда расти дальше. Для&nbsp;тех, кто сделал все задания и&nbsp;был на&nbsp;всех разборах.</p><p>После итогового задания именной сертификат.</p><div class="tags"><span class="tag">для тарифа «Со&nbsp;мной»</span></div><div class="who-ans who-rec"><span class="tag">для тарифа «С&nbsp;наставницей»</span><p>Смотришь <b>записи моих разборов</b></p></div></article>
+      <article class="how"><h3>Наставница и&nbsp;чат</h3><p>Наставница это моя ученица. Она <b>проверяет твои задания</b>. Вопросы задаёшь в&nbsp;чате потока.</p><div class="who-ans"><span class="tag">для тарифа «С&nbsp;наставницей»</span><p>В&nbsp;чате отвечает <b>наставница</b></p></div><div class="who-ans"><span class="tag">для тарифа «Со&nbsp;мной»</span><p>В&nbsp;чате отвечаем <b>наставница и&nbsp;я</b></p></div></article>
+      <article class="how"><h3>Что остаётся у&nbsp;тебя</h3><p><b>Все уроки навсегда</b> и&nbsp;база ответов на&nbsp;вопросы учениц. Дополнительные уроки: сайты, дизайн, воронки, интерфейсы сервисов.</p><div class="tags"><span class="tag">для тарифа «С&nbsp;наставницей»</span><span class="tag">для тарифа «Со&nbsp;мной»</span></div></article>
     </div>
   </div>
 </section>
@@ -798,18 +847,28 @@
 <section class="resume" id="resume">
   <div class="wrap">
     <h2>Как я&nbsp;помогаю найти работу?</h2>
-    <ul class="job-list"><li>Своё агентство по&nbsp;подбору персонала и&nbsp;сотрудничество с&nbsp;другими</li><li>Мои ученицы первыми в&nbsp;очереди на&nbsp;вакансии</li><li>База предпринимателей и&nbsp;40 чатов с&nbsp;вакансиями</li><li>Разбор резюме (не&nbsp;во&nbsp;всех форматах участия)</li></ul>
+    <ul class="job-cards"><li><i aria-hidden="true">🎯</i><h3>Свой поиск</h3><p>Учу самой <b>находить предпринимателей</b> и&nbsp;писать им лично.</p></li><li><i aria-hidden="true">🗃️</i><h3>База</h3><p>Даю <b>базу предпринимателей</b> и&nbsp;учу собирать свою.</p></li><li><i aria-hidden="true">💬</i><h3>Вакансии</h3><p><b>40&nbsp;телеграм-чатов</b> с&nbsp;вакансиями и&nbsp;отклики на&nbsp;hh.ru.</p></li><li><i aria-hidden="true">📝</i><h3>Собеседования</h3><p>Готовим <b>резюме, письма</b> и&nbsp;ответы на&nbsp;вопросы.</p></li></ul>
     <h3 class="cv-title">Твоё резюме после обучения</h3>
     <div class="cv">
       <div class="cv-top">
         <div class="cv-ava">А</div>
         <div class="cv-who"><h3>Анна</h3><p class="cv-role">Бизнес-ассистент руководителя</p><p class="cv-meta">Удалённо, 3&#8209;4&nbsp;часа в&nbsp;день, готова к&nbsp;проекту</p></div>
-        <span class="cv-cert">Сертификат программы</span>
+        <span class="cv-cert">Сертификат: тариф «Со&nbsp;мной»</span>
       </div>
       <p class="cv-label">Ключевые навыки</p>
       <ul class="cv-chips"><li>Календарь и&nbsp;задачи руководителя</li><li>Почта и&nbsp;мессенджеры</li><li>Документооборот</li><li>Отчёты и&nbsp;регламенты</li><li>Презентации</li><li>Базы знаний</li><li>Подрядчики, встречи и&nbsp;поездки</li><li>Работа с&nbsp;нейросетями</li></ul>
       <p class="cv-label">Портфолио</p>
       <ul class="cv-port"><li><img src="port-1.webp" alt="Календарь" loading="lazy"><span>Календарь</span></li><li><img src="port-2.webp" alt="Задачник" loading="lazy"><span>Задачник</span></li><li><img src="port-3.webp" alt="Отчёт" loading="lazy"><span>Отчёт</span></li><li><img src="port-4.webp?v=2" alt="Регламент" loading="lazy"><span>Регламент</span></li><li><img src="port-5.webp" alt="Презентация" loading="lazy"><span>Презентация</span></li><li><img src="port-6.webp" alt="База знаний" loading="lazy"><span>База знаний</span></li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="formats3" id="formats">
+  <div class="wrap">
+    <h2>Какой формат тебе подойдёт?</h2>
+    <div class="fm-grid">
+      <article class="fm"><h3>С&nbsp;наставницей</h3><ul><li>6&nbsp;недель и&nbsp;неделя предобучения, мини-группа</li><li>Уроки в&nbsp;записи и&nbsp;дополнительные уроки: сайты, дизайн, воронки</li><li>Обучаем работе с&nbsp;ИИ</li><li>Портфолио из&nbsp;6&nbsp;работ и&nbsp;резюме по&nbsp;шаблону</li><li>База предпринимателей и&nbsp;40&nbsp;чатов с&nbsp;вакансиями</li><li>Наставница проверяет домашние задания</li><li>Чат с&nbsp;ответами наставницы и&nbsp;база ответов</li><li>Записи моих разборов</li></ul><a data-goal="format_1" class="fm-btn" href="https://t.me/m/k4XJcvEnMGY1" target="_blank" rel="noopener">Хочу этот формат</a><p class="fm-next"><b>Это запись на&nbsp;бесплатную карьерную консультацию.</b> Напиши мне слово «Разбор»: в&nbsp;переписке разберём твою ситуацию, подберём формат, расскажу условия и&nbsp;стоимость и&nbsp;честно скажу, подходит&nbsp;ли тебе это.</p></article>
+      <article class="fm fm-main"><h3>Со&nbsp;мной</h3><p class="fm-plus">Всё, что с&nbsp;наставницей, и&nbsp;ещё:</p><ul><li>3&nbsp;живых разбора: задания, резюме, отклики, собеседования</li><li>Я&nbsp;смотрю твои ключевые работы</li><li>Мои ответы в&nbsp;чате</li><li>Именной сертификат</li><li>Личный созвон в&nbsp;конце, если сделаешь все задания и&nbsp;придёшь на&nbsp;все разборы</li></ul><a data-goal="format_2" class="fm-btn" href="https://t.me/m/k4XJcvEnMGY1" target="_blank" rel="noopener">Хочу этот формат</a><p class="fm-next"><b>Это запись на&nbsp;бесплатную карьерную консультацию.</b> Напиши мне слово «Разбор»: в&nbsp;переписке разберём твою ситуацию, подберём формат, расскажу условия и&nbsp;стоимость и&nbsp;честно скажу, подходит&nbsp;ли тебе это.</p></article>
     </div>
   </div>
 </section>
@@ -822,7 +881,7 @@
       <li><div class="st-head"><i>✍️</i><span>Шаг 2</span></div><p>Пишешь слово «Разбор»</p></li>
       <li><div class="st-head"><i>💬</i><span>Шаг 3</span></div><p>В&nbsp;переписке разбираем, с&nbsp;какого шага тебе стартовать, сколько и&nbsp;когда ты&nbsp;сможешь зарабатывать, отвечаю про обучение, условия и&nbsp;стоимость и&nbsp;честно говорю, подходит&nbsp;ли тебе это</p></li>
     </ol>
-    <div class="prof-cta"><div class="cta-in"><a data-goal="consult_telegram" class="btn" href="https://t.me/m/k4XJcvEnMGY1" target="_blank" rel="noopener">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a></div><p class="consult-note">10&nbsp;свободных мест в&nbsp;неделю, консультации веду сама</p></div>
+    <div class="prof-cta"><div class="cta-in"><a data-goal="consult_telegram" class="btn" href="https://t.me/m/k4XJcvEnMGY1" target="_blank" rel="noopener">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a></div><p class="consult-note"><b>Консультация бесплатная.</b> Веду её сама, в&nbsp;неделю 10&nbsp;свободных мест</p></div>
   </div>
 </section>
 
@@ -832,25 +891,36 @@
     <div class="faq-list">
       <details><summary>У&nbsp;меня нет опыта и&nbsp;я&nbsp;не&nbsp;технарь, справлюсь?</summary><p>Справишься. У&nbsp;бизнес-ассистента нет сложных технических задач: вся работа в&nbsp;простых приложениях, в&nbsp;которых можно освоиться за&nbsp;неделю. Нейросетям тоже учим на&nbsp;сопровождении.</p></details>
       <details><summary>Я никогда не работала с&nbsp;нейросетями, справлюсь?</summary><p>Справишься. На&nbsp;практике с&nbsp;экспертами мы с&nbsp;нуля настраиваем нейросети и&nbsp;разбираем, какую часть каждой задачи можно им отдать.</p></details>
-      <details><summary>Сколько времени нужно на&nbsp;учёбу?</summary><p>1&#8209;1,5&nbsp;часа в&nbsp;день и&nbsp;одна практическая работа в&nbsp;неделю. Занимаешься, когда удобно.</p></details>
+      <details><summary>Сколько времени нужно на&nbsp;учёбу?</summary><p>1&#8209;1,5&nbsp;часа в&nbsp;день, плюс практические задания. Занимаешься, когда удобно.</p></details>
       <details><summary>Надо весь день сидеть на&nbsp;связи?</summary><p>Нет. Задачи занимают 3&#8209;4&nbsp;часа, на&nbsp;сообщения руководителя отвечаешь в&nbsp;течение дня.</p></details>
       <details><summary>Нужен ли ноутбук?</summary><p>Да, нужен ноутбук или&nbsp;компьютер, подойдёт простой.</p></details>
-      <details><summary>Есть гарантия, что я найду работу?</summary><p>Гарантии трудоустройства я не&nbsp;даю: результат зависит от&nbsp;того, как ты выполняешь задания и&nbsp;мои рекомендации по&nbsp;поиску. Со&nbsp;своей стороны я даю систему поиска на&nbsp;hh.ru, в&nbsp;Telegram и&nbsp;через базу предпринимателей, а&nbsp;на&nbsp;разборах со&nbsp;мной на&nbsp;созвоне смотрю твою ситуацию и&nbsp;подсказываю, что поменять.</p></details>
-      <details><summary>А&nbsp;вдруг я не&nbsp;найду руководителя?</summary><p>В&nbsp;программе есть отдельный этап поиска: база предпринимателей, 40&nbsp;чатов с&nbsp;вакансиями, рассылка через ChatGPT и&nbsp;подготовка к&nbsp;собеседованию.</p></details>
       <details><summary>Когда будут первые деньги?</summary><p>Уже на&nbsp;предобучении можно попробовать разовые задачи. На&nbsp;постоянные проекты начинаем откликаться с&nbsp;середины 4&#8209;й недели.</p></details>
-      <details><summary>Как мне будут платить и&nbsp;не&nbsp;обманут ли?</summary><p>Платит предприниматель, с&nbsp;которым ты&nbsp;работаешь. Обычно это не&nbsp;трудовой договор: ты&nbsp;оформляешь самозанятость в&nbsp;приложении «Мой налог», вы&nbsp;заключаете договор на&nbsp;услуги, и&nbsp;на&nbsp;каждую оплату ты&nbsp;отправляешь чек. До&nbsp;начала работы письменно договоритесь о&nbsp;задачах, сумме и&nbsp;дате оплаты. Про оформление и&nbsp;безопасность на&nbsp;удалёнке я рассказываю на&nbsp;обучении.</p></details>
-      <details><summary>Сколько стоит?</summary><p>Стоимость я называю на&nbsp;консультации.</p></details>
-      <details><summary>Можно ли платить частями?</summary><p>Да, оплату можно разделить на&nbsp;части. Подробности расскажу на&nbsp;консультации.</p></details>
-      <details><summary>Нужно ли платить за&nbsp;сервисы?</summary><p>Для поиска через базу предпринимателей понадобится подписка на&nbsp;ChatGPT, её ученицы оплачивают сами. Чаще всего хватает одного месяца подписки, чтобы найти проект.</p></details>
-      <details><summary>Что даёт сертификат?</summary><p>Его получают те, кто сдал итоговое задание «Неделя ассистента». Сертификат добавляешь в&nbsp;резюме на&nbsp;hh.ru и&nbsp;в&nbsp;портфолио, и&nbsp;предприниматель видит, что ты&nbsp;прошла обучение до&nbsp;конца.</p></details>
-      <details><summary>Не&nbsp;заменит ли меня нейросеть?</summary><p>Нет. Нейросеть не&nbsp;договаривается и&nbsp;не&nbsp;пишет людям за&nbsp;тебя, а&nbsp;предпринимателю нужен человек, который понимает с&nbsp;полуслова.</p></details>
+      <details><summary>Можно ли платить частями?</summary><p>Да, есть банковская рассрочка без процентов до&nbsp;12&nbsp;месяцев. Ежемесячный платёж посчитаем на&nbsp;консультации.</p></details>
+    </div>
+    <div class="rass">
+      <div class="rass-main">
+        <h2 class="rass-h">Рассрочка</h2>
+        <p class="rass-sub">Без процентов: не&nbsp;нужно платить всё сразу</p>
+        <a data-goal="installment_telegram" class="btn" href="https://t.me/m/k4XJcvEnMGY1" target="_blank" rel="noopener">Узнать про рассрочку</a>
+      </div>
+      <ul class="rass-list">
+        <li>Банковская рассрочка <b>без процентов</b></li>
+        <li>Небольшие платежи <b>до&nbsp;12&nbsp;месяцев</b></li>
+        <li>Решение и&nbsp;условия определяет <b>банк</b></li>
+        <li>Ежемесячный платёж <b>посчитаем на&nbsp;консультации</b></li>
+      </ul>
     </div>
   </div>
 </section>
 
 <footer class="foot"><div class="wrap">
-  <p>Бизнес&#8209;ассистент, Екатерина Полоз</p>
-  <p class="foot-links"><span>Оферта</span><span>Политика конфиденциальности</span><span>Согласие на&nbsp;обработку данных</span></p>
+  <div class="foot-top">
+    <p><b>Екатерина Полоз</b><br>Самозанятая, плательщик НПД<br>ИНН&nbsp;380585297330</p>
+    <p><b>Почта</b><br><a href="mailto:kkatshr@gmail.com">kkatshr@gmail.com</a></p>
+    <p><b>Telegram</b><br><a href="https://t.me/katshr" target="_blank" rel="noopener">@katshr</a></p>
+    <p class="foot-links"><a href="oferta.html">Публичная оферта</a><a href="politika.html">Политика обработки данных</a><a href="soglasie.html">Согласие на&nbsp;обработку данных</a><a href="rassylka.html">Согласие на&nbsp;рассылку</a></p>
+  </div>
+  <p class="foot-copy">©&nbsp;Екатерина Полоз, 2026. Все права защищены. Копировать материалы сайта можно только с&nbsp;письменного разрешения.</p>
 </div></footer>
 <script>
 /* ===== Настройки страницы ===== */
