@@ -3,17 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI бизнес&#8209;ассистент — Катя Полоз</title>
-<meta name="description" content="Авторское сопровождение Кати Полоз: освой профессию AI бизнес&#8209;ассистента с нуля за 6 недель.">
+<title>Бизнес&#8209;ассистент — Катя Полоз</title>
+<meta name="description" content="Авторское сопровождение Кати Полоз: освой профессию бизнес&#8209;ассистента с нуля за 6 недель.">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ekaterina-poloz.github.io/">
+<meta property="og:title" content="Бизнес&#8209;ассистент — Катя Полоз">
+<meta property="og:description" content="Освой профессию с нуля за 6 недель и построй путь к первым 50.000₽ в месяц на удалёнке">
+<meta property="og:image" content="https://ekaterina-poloz.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#eeeeee;--ink:#0b0b0b;--text:#3a4150;--muted:#6b7482;--line:#e1e8ef;--card:#f3f6fa;
-    --blue:#2d6bff;--sky:#18a8ff;--teal:#12d6c4;
-    --grad:linear-gradient(90deg,#2d6bff 0%,#18a8ff 52%,#12d6c4 100%);
+    --accent:#bc434b;
+    --grad:linear-gradient(90deg,#93303a 0%,#bc434b 52%,#c64f57 100%);
+    --grad-light:linear-gradient(90deg,#d9606a 0%,#e87c83 52%,#f4a3a7 100%);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{background:var(--bg);scroll-behavior:smooth}
@@ -23,7 +33,7 @@
   .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 
   /* ---------- первый экран (светлый, минимализм) ---------- */
-  .hero-shell{position:relative;z-index:3;filter:drop-shadow(0 10px 14px rgba(20,50,90,.12))}
+  .hero-shell{position:relative;z-index:3;filter:drop-shadow(0 10px 14px rgba(90,25,30,.12))}
   .hero{--notch-w:140px;--notch-h:20px;background:#fff;border-radius:0 0 32px 32px;padding:32px 0 0;overflow:hidden;
     -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 22' preserveAspectRatio='none'%3E%3Cpath d='M0 22 C36 22 46 0 80 0 C114 0 124 22 160 22 Z'/%3E%3C/svg%3E") center calc(100% + 1px) / var(--notch-w) var(--notch-h) no-repeat,linear-gradient(#000,#000);
     -webkit-mask-composite:xor;
@@ -89,6 +99,8 @@
     .stat-card b{display:block;font-size:clamp(34px,3.3vw,46px);line-height:1;font-weight:400;letter-spacing:-.045em;color:var(--ink);white-space:nowrap}
     .stat-card p{margin-top:20px;font-size:16px;line-height:1.3;color:var(--ink)}
     .stat-card span{display:block;margin-top:2px;font-size:15px;line-height:1.3;color:var(--muted)}
+    .stat-card.stat-wide{grid-column:1/-1;padding:18px 22px;font-size:17px;line-height:1.4}
+    .stat-card.stat-wide b{display:inline;font-size:inherit;font-weight:700;letter-spacing:-.01em}
     .stat-card svg{position:absolute;right:18px;top:20px;width:22px;height:22px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:square}
 
     .hero-photo{grid-column:2;grid-row:1 / span 5;align-self:end;margin:0;display:block;overflow:visible;width:100%}
@@ -161,26 +173,15 @@
   .nums{margin-top:28px;display:grid;grid-template-columns:1fr;gap:12px}
   .prof-sub{margin-top:16px;font-size:clamp(18px,1.7vw,22px);line-height:1.4;color:#b9c0cc}
   .num{display:flex;flex-direction:column;border-radius:30px;background:#fff;color:var(--ink);padding:26px 26px 28px}
-  .num-top{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:34px}
-  .lvl{display:inline-block;padding:7px 13px;border-radius:999px;background:#f0f2f5;font-size:13px;font-weight:600;letter-spacing:.02em;color:#555c68}
-  .bars{display:flex;align-items:flex-end;gap:5px;height:30px}
-  .bars s{display:block;width:8px;border-radius:4px;background:#dfe3ea}
-  .bars s:nth-child(1){height:12px} .bars s:nth-child(2){height:30px}
-  .num[data-n="1"] .bars s:nth-child(-n+1),.num[data-n="2"] .bars s{background:var(--grad)}
-  .num h3{font-size:clamp(28px,7.6vw,36px);line-height:1.08;font-weight:600;letter-spacing:-.04em;text-wrap:balance}
-  .num b{display:block;margin-top:auto;padding-top:26px;font-size:clamp(19px,5.2vw,23px);line-height:1.3;font-weight:700;letter-spacing:-.02em}
-  .num p{margin-top:8px;font-size:clamp(15px,1.25vw,17px);line-height:1.4;color:#5b6270}
-  .num b::before{content:"";display:block;height:1px;margin-bottom:22px;background:#e6e9ee}
-  /* верхний уровень залит нашим градиентом */
-  /* стрелки между карточками: на телефоне вниз, на компьютере вправо */
-  .num{position:relative}
-  .num:not(:last-child)::after{content:"";position:absolute;z-index:2;left:50%;bottom:-28px;width:44px;height:44px;margin-left:-22px;border-radius:50%;
-    background:#000 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 5v14M6 13l6 6 6-6'/%3E%3C/svg%3E") center/20px 20px no-repeat}
+  .num h3{font-size:clamp(18px,1.6vw,21px);line-height:1.25;font-weight:600;letter-spacing:-.02em;color:#555c68}
+  .num b{display:block;margin-top:14px;font-size:clamp(40px,11vw,52px);line-height:1;font-weight:700;letter-spacing:-.045em;white-space:nowrap}
+  .num .per{display:block;margin-top:6px;font-style:normal;font-size:17px;font-weight:600}
+  .num p{margin-top:18px;padding-top:16px;border-top:1px solid #e6e9ee;font-size:clamp(15px,1.25vw,17px);line-height:1.4;color:#5b6270;text-wrap:pretty}
+  /* верхняя ступень залита нашим градиентом */
   .num.top{background:var(--grad);color:#fff}
-  .num.top .lvl{background:rgba(255,255,255,.22);color:#fff}
-  .num.top .bars s{background:#fff!important}
-  .num.top b::before{background:rgba(255,255,255,.4)}
-  .num.top p{color:rgba(255,255,255,.92)}
+  .num.top h3{color:#fff}
+  .num.top p{color:#fff;border-top-color:rgba(255,255,255,.4)}
+  .prof-note{margin:28px auto 0;max-width:720px;text-align:center;font-size:clamp(16px,1.35vw,19px);line-height:1.5;color:#b9c0cc;text-wrap:balance}
   .reasons{margin-top:28px;display:grid;grid-template-columns:1fr;gap:12px}
   .reason{border-radius:28px;background:#fff;color:var(--ink);padding:26px 24px 28px}
   .reason h3{display:flex;align-items:center;gap:14px}
@@ -199,7 +200,6 @@
   @media (min-width:760px){
     .prof{padding:150px 0 110px}
     .nums{margin-top:44px;grid-template-columns:repeat(2,1fr);gap:16px}
-    .num:not(:last-child)::after{left:auto;bottom:auto;right:-30px;top:50%;margin:-22px 0 0;background:#000 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/20px 20px no-repeat}
     .num{padding:32px 30px 36px;border-radius:34px}
     .reasons{margin-top:44px;grid-template-columns:repeat(3,1fr);gap:16px}
     .reason{padding:30px 28px 34px;border-radius:32px}
@@ -207,21 +207,53 @@
     .prof-cta .btn{display:block;width:auto;padding:24px 44px;font-size:18px}
   }
 
+  /* четыре ступени: на узком компьютере 2×2, на широком лестница в один ряд */
+  @media (min-width:1100px){
+    .nums{grid-template-columns:repeat(4,minmax(0,1fr));align-items:end}
+    .num{padding:28px 24px 30px;min-height:268px}
+    .num[data-n="2"]{min-height:308px} .num[data-n="3"]{min-height:348px} .num[data-n="4"]{min-height:388px}
+    .num b{font-size:clamp(28px,2.55vw,33px);margin-top:0;padding-top:28px}
+  }
+
   /* ---------- блок 5: чем занимается бизнес-ассистент (светло-серый) ---------- */
   .duties{position:relative;z-index:1;background:#eee;color:var(--ink);margin-top:-36px;padding:132px 0 88px;border-radius:0 0 36px 36px}
   .duties .wrap{max-width:1240px}
   .duties h2{font-size:clamp(38px,10.4vw,76px);line-height:1.02;font-weight:600;letter-spacing:-.05em;text-wrap:balance}
-  .duties-sub{margin-top:18px;max-width:640px;font-size:clamp(18px,1.7vw,22px);line-height:1.4;color:var(--text);text-wrap:pretty}
-  .tasks{list-style:none;margin-top:34px;display:grid;grid-template-columns:1fr;gap:12px}
-  .task{border-radius:30px;background:#fff;padding:22px 22px 22px;display:flex;flex-direction:column;gap:18px}
-  .task h3{display:flex;align-items:center;gap:14px;font-size:clamp(19px,1.7vw,23px);line-height:1.25;font-weight:600;letter-spacing:-.025em}
-  .task h3 i{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:#f1f4f8;font-style:normal;font-size:23px}
-  .task-ai{background:var(--grad);color:#fff}
-  .task-ai h3 i{background:rgba(255,255,255,.22)}
-  .task-ai h3{font-size:clamp(24px,2.6vw,36px);letter-spacing:-.035em}
-  .ai-text b{font-weight:700;color:#0b0b0b}
-  .ai-text{display:grid;gap:14px;padding:22px 24px;border-radius:24px;background:#fff;font-size:clamp(16px,1.35vw,19px);line-height:1.5;color:#1d2733;text-wrap:pretty}
-  .task img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;border-radius:20px;margin-top:auto;border:1px solid #e6e9ee}
+  .skills{list-style:none;margin-top:34px;display:grid;grid-template-columns:1fr;gap:12px}
+  .skill{display:flex;flex-direction:column;border-radius:30px;background:#fff;padding:14px 14px 24px}
+  .skill-media{position:relative;display:block;aspect-ratio:16/10;border-radius:20px;overflow:hidden;background:#f1f4f8;border:1px solid #e6e9ee}
+  .skill-media img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left}
+  .skill-media.duo img{position:absolute;width:78%;height:78%;border-radius:12px;box-shadow:0 4px 18px rgba(0,0,0,.18)}
+  .skill-media.duo img:first-child{left:5%;top:6%}
+  .skill-media.duo img:last-child{right:5%;bottom:6%}
+  .skill-media.quad{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px;padding:6px}
+  .skill-media.quad img{min-height:0;border-radius:10px}
+  .skill h3{margin:20px 10px 0;font-size:clamp(21px,2vw,26px);line-height:1.18;font-weight:600;letter-spacing:-.03em;text-wrap:balance}
+  .skill p{margin:12px 10px 0;font-size:clamp(16px,1.3vw,18px);line-height:1.45;color:#4a4a4a;text-wrap:pretty}
+  .goal{position:relative;margin-top:12px;border-radius:30px;background:#0b0b0d;color:#fff;overflow:hidden;display:grid;grid-template-columns:1fr}
+  .goal-text{padding:32px 24px 8px}
+  .goal-lead{font-size:17px;color:#b9c0cc}
+  .goal h3{margin-top:10px;font-size:clamp(30px,8vw,52px);line-height:1.06;font-weight:600;letter-spacing:-.045em;text-wrap:balance}
+  /* цепочка «змейкой»: три вправо, вниз, три влево, вниз к итогу */
+  .goal ol{list-style:none;margin-top:26px;display:grid;grid-template-columns:repeat(3,max-content);column-gap:30px;row-gap:36px;justify-items:center;justify-content:center}
+  .goal li{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:13px;line-height:1.25;font-weight:500;color:#e9ebef}
+  .goal li i{font-style:normal;font-size:22px;line-height:1}
+  .goal li:nth-child(1){grid-area:1/1}
+  .goal li:nth-child(2){grid-area:1/2}
+  .goal li:nth-child(3){grid-area:1/3}
+  .goal li:nth-child(4){grid-area:2/3}
+  .goal li:nth-child(5){grid-area:2/2}
+  .goal li:nth-child(6){grid-area:2/1}
+  .goal li:nth-child(7){grid-area:3/1;margin:0 -22px;font-weight:700;color:#fff}
+  .goal li:not(:last-child)::after{content:"";position:absolute;background:#9aa0ab;-webkit-mask:var(--arrow) center/100% 100% no-repeat;mask:var(--arrow) center/100% 100% no-repeat}
+  .goal li:nth-child(-n+2)::after,.goal li:nth-child(4)::after,.goal li:nth-child(5)::after{width:22px;height:10px;top:calc(50% - 5px);--arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 10' preserveAspectRatio='none' fill='none' stroke='black' stroke-width='1.4'%3E%3Cpath d='M0 5H20.5M16.5 1l4 4-4 4'/%3E%3C/svg%3E")}
+  .goal li:nth-child(-n+2)::after{left:calc(100% + 4px)}
+  .goal li:nth-child(4)::after,.goal li:nth-child(5)::after{right:calc(100% + 4px);transform:scaleX(-1)}
+  .goal li:nth-child(3)::after,.goal li:nth-child(6)::after{width:10px;height:24px;top:calc(100% + 6px);left:calc(50% - 5px);--arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 24' fill='none' stroke='black' stroke-width='1.4'%3E%3Cpath d='M5 0v22M1 18l4 4 4-4'/%3E%3C/svg%3E")}
+  /* фото затемнено и растворяется в чёрном фоне, как на образце */
+  .goal-photo{position:relative;aspect-ratio:4/5;margin-top:8px}
+  .goal-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%;filter:brightness(1.04);transform:scaleX(-1)}
+  .goal-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b0b0d 0%,rgba(11,11,13,.35) 22%,rgba(11,11,13,0) 45%,rgba(11,11,13,.35) 100%)}
   .fit-row{margin-top:12px;display:grid;gap:12px}
   .fit{border-radius:30px;padding:26px 26px 28px;background:#fff}
   .fit h3{font-size:clamp(22px,2.1vw,26px);line-height:1.15;font-weight:600;letter-spacing:-.035em}
@@ -231,13 +263,28 @@
   .fit.no{background:#0b0b0d;color:#fff}
   .fit.no li{color:#c4cad4}
   .fit.no li::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E") center/12px 12px no-repeat,linear-gradient(135deg,#ff5a5a,#e0182d)}
+  @media (min-width:700px){
+    .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (min-width:700px) and (max-width:959px){.skill:nth-child(7){grid-column:1/-1} .skill:nth-child(7) .skill-media{aspect-ratio:16/5} .skill:nth-child(7) .skill-media img{object-position:center}}
   @media (min-width:960px){
     .duties{padding:160px 0 110px}
-    .tasks{margin-top:48px;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-    .task{border-radius:34px;padding:28px 28px 28px}
-    .task:nth-child(5){grid-column:1/-1}
-    .task:nth-child(5) img{aspect-ratio:21/9}
-    .task-ai{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);column-gap:56px;align-items:center;padding:40px 44px}
+    .skills{margin-top:48px;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+    .skill{grid-column:span 3;border-radius:34px;padding:16px 16px 28px}
+    .skill:nth-child(-n+3){grid-column:span 4}
+    .skill:nth-child(n+4) h3{font-size:clamp(19px,1.7vw,22px)}
+    .skill:nth-child(n+4) p{font-size:16px}
+    .goal{margin-top:16px;border-radius:34px;grid-template-columns:minmax(0,1fr);min-height:460px}
+    .goal-text{position:relative;z-index:2;width:58%;padding:48px 0 48px 48px;align-self:center}
+    .goal ol{column-gap:48px;justify-content:start;margin-left:14px}
+    .goal li:nth-child(7){margin:0 -14px}
+    .goal li{flex-direction:row;gap:7px;font-size:15px}
+    .goal li i{font-size:19px}
+    .goal li:nth-child(-n+2)::after,.goal li:nth-child(4)::after,.goal li:nth-child(5)::after{width:36px;top:calc(50% - 5px)}
+    .goal li:nth-child(-n+2)::after{left:calc(100% + 6px)}
+    .goal li:nth-child(4)::after,.goal li:nth-child(5)::after{right:calc(100% + 6px)}
+    .goal-photo{position:absolute;top:0;bottom:0;right:0;width:54%;margin:0;aspect-ratio:auto}
+    .goal-photo::after{background:linear-gradient(90deg,#0b0b0d 0%,rgba(11,11,13,.6) 18%,rgba(11,11,13,0) 52%,rgba(11,11,13,.12) 100%)}
     .fit-row{margin-top:16px;grid-template-columns:1fr 1fr;gap:16px}
     .fit{border-radius:34px;padding:32px 32px 34px}
   }
@@ -248,30 +295,41 @@
   .program h2{font-size:clamp(36px,9.6vw,72px);line-height:1.02;font-weight:600;letter-spacing:-.05em;text-wrap:balance;max-width:980px}
   .p-stats{margin-top:34px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   .p-stat{border-radius:26px;background:#111214;border:1px solid #26292f;padding:22px 22px 24px}
-  .p-stat b{display:block;font-size:clamp(20px,5.6vw,42px);line-height:1;font-weight:700;letter-spacing:-.04em;white-space:nowrap;color:#fff}
-  .p-stat:last-child{grid-column:1/-1}
+  .p-stat b{display:block;font-size:clamp(20px,3.1vw,38px);line-height:1;font-weight:700;letter-spacing:-.04em;white-space:nowrap;color:#fff}
+  .fmt-note{margin-top:14px;font-size:15px;line-height:1.45;color:#9aa3b2}
   .p-stat span{display:block;margin-top:12px;font-size:clamp(14px,1.3vw,16px);line-height:1.35;color:#b6bdc9}
 
 
-  /* путь: белые карточки на всю ширину, стрелки вниз между ними */
-  .steps{margin-top:40px;display:grid;grid-template-columns:1fr;gap:44px}
-  .step{position:relative;border-radius:30px;background:#fff;color:var(--ink);padding:26px 24px 28px}
-  .step .when{font-size:clamp(30px,8vw,52px);line-height:1;font-weight:700;letter-spacing:-.045em;color:var(--ink);width:fit-content}
-  .step h3{margin-top:12px;font-size:clamp(23px,2.4vw,34px);line-height:1.12;font-weight:600;letter-spacing:-.04em;text-wrap:balance}
-  .step p:not(.when){margin-top:18px;padding:18px 20px;border-radius:22px;background:#f1f2f4;font-size:clamp(16px,1.3vw,19px);line-height:1.45;color:#1d2733;text-wrap:pretty}
-  .step:not(:last-child)::after{content:"";position:absolute;z-index:2;left:50%;bottom:-33px;width:44px;height:44px;margin-left:-22px;border-radius:50%;
-    background:#000 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 5v14M6 13l6 6 6-6'/%3E%3C/svg%3E") center/20px 20px no-repeat}
+  /* модули: номер и название, пункты в две колонки, справа результат, снизу превью */
+  .mods{margin-top:36px;display:grid;gap:14px}
+  .mod{border-radius:30px;background:#fff;color:var(--ink);padding:26px 22px 24px}
+  .mod h3{font-size:clamp(25px,2.8vw,40px);line-height:1.1;font-weight:700;letter-spacing:-.04em;text-wrap:balance}
+  .mod h3 i{font-style:normal;color:var(--accent)}
+  .mod-when{margin-top:8px;font-size:15px;font-weight:600;color:#6b7482}
+  .mod-body{margin-top:20px;display:grid;gap:18px}
+  .mod-list{list-style:none}
+  .mod-list li{position:relative;break-inside:avoid;padding:0 0 12px 20px;font-size:clamp(16px,1.3vw,18px);line-height:1.4;color:#1d2733}
+  .mod-list li::before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  .mod-res{align-self:start;padding:20px 22px;border-radius:22px;background:#fbeced;font-size:clamp(17px,1.45vw,20px);line-height:1.4;color:#1d2733;text-wrap:pretty}
+  .mod-res span{display:block;margin-bottom:6px;font-size:14px;font-weight:700;color:#a8353d}
+  .mod-res b{font-weight:700;color:#0b0b0b}
+  .mod-shots{margin-top:10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .mod-shots img{display:block;width:100%;aspect-ratio:16/10;height:auto;object-fit:cover;object-position:top left;border-radius:14px;border:1px solid #e6e9ee}
+  @media (min-width:600px){
+    .mod-list{columns:2;column-gap:28px}
+    .mod-shots{grid-template-columns:repeat(4,minmax(0,1fr))}
+  }
   @media (min-width:960px){
     .program{padding:160px 0 120px}
-    .p-stats{margin-top:48px;grid-template-columns:repeat(3,1fr);gap:16px}
-    .p-stat:last-child{grid-column:auto}
+    .p-stats{margin-top:48px;grid-template-columns:repeat(4,1fr);gap:16px}
     .p-stat{border-radius:30px;padding:28px 28px 30px}
-    .steps{margin-top:52px;gap:48px}
-    .step{border-radius:36px;padding:44px 48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:56px;align-items:center}
-    .step>.when,.step>h3{grid-column:1}
-    .step>p:not(.when){grid-column:2;grid-row:1/span 3;margin-top:0;padding:28px 32px;border-radius:28px}
-    .step>h3{margin-top:14px}
+    .mods{gap:16px}
+    .mod{border-radius:36px;padding:40px 44px}
+    .mod-body{margin-top:26px;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);column-gap:40px}
+    .mod-shots{margin-top:18px;gap:14px}
   }
+  .program-total{margin:56px auto 0;max-width:900px;text-align:center;font-size:clamp(26px,3.4vw,44px);line-height:1.15;font-weight:600;letter-spacing:-.04em;text-wrap:balance}
+  .program .program-total+.prof-cta{margin-top:36px}
   .p-final{margin:64px auto 56px;max-width:980px;text-align:center;font-size:clamp(30px,8vw,64px);line-height:1.06;font-weight:600;letter-spacing:-.045em;text-wrap:balance}
   .p-final span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
   @media (min-width:960px){.p-final{margin:96px auto 80px}}
@@ -285,7 +343,7 @@
   .bonus h3{display:flex;align-items:center;gap:14px;font-size:clamp(21px,2vw,26px);line-height:1.2;font-weight:600;letter-spacing:-.03em}
   .bonus h3 i{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:#f1f4f8;font-style:normal;font-size:23px;line-height:1}
   .bonus p{margin-top:16px;font-size:clamp(16px,1.3vw,18px);line-height:1.5;color:#4a4a4a;text-wrap:pretty}
-  .bonus p.bonus-accent{margin-top:12px;font-weight:700;color:#1f5fe6}
+  .bonus p.bonus-accent{margin-top:12px;font-weight:700;color:#a8353d}
   .bonuses .prof-cta{margin-top:48px}
   .bonuses .prof-cta .intro{color:#4f5766}
   @media (min-width:960px){
@@ -331,12 +389,15 @@
   .support .wrap{max-width:1240px}
   .support h2{font-size:clamp(38px,10vw,72px);line-height:1.02;font-weight:600;letter-spacing:-.05em;text-wrap:balance;max-width:900px}
   .sup-grid{margin-top:34px;display:grid;grid-template-columns:1fr;gap:12px}
-  .support .prof-cta{margin-top:48px}
-  .support .prof-cta .intro{color:#4f5766}
+  .support .fmt-note{color:#4f5766}
+  .job-list{list-style:none;margin-top:18px;display:grid;gap:10px}
+  .job-list li{border-radius:18px;background:#f1f2f4;padding:14px 16px;font-size:16px;line-height:1.35;font-weight:500;color:#1d2733}
   @media (min-width:960px){
     .support{padding:160px 0 110px}
     .sup-grid{margin-top:48px;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
     .sup-grid .bonus{grid-column:span 2}
+    .sup-grid .bonus-wide{grid-column:1/-1}
+    .job-list{grid-template-columns:repeat(5,minmax(0,1fr))}
     .support .prof-cta{margin-top:64px}
   }
 
@@ -350,23 +411,21 @@
   .fmt-grid{margin-top:34px;display:grid;gap:12px}
   .fmt{display:flex;flex-direction:column;border-radius:30px;background:#fff;color:var(--ink);padding:28px 24px 26px}
   .fmt h3{font-size:clamp(23px,2.3vw,30px);line-height:1.12;font-weight:600;letter-spacing:-.035em;text-wrap:balance}
+  .fmt-pills{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+  .fmt .fmt-pills .fmt-term{margin-top:0}
   .fmt-term{margin-top:12px;display:inline-block;align-self:flex-start;padding:7px 14px;border-radius:999px;background:#000;color:#fff;font-size:14px;font-weight:600}
   .fmt p:not(.fmt-term){margin-top:16px;font-size:clamp(16px,1.35vw,19px);line-height:1.5;color:#4a4a4a;text-wrap:pretty}
   .fmt p.fmt-calls{margin-top:12px;font-size:clamp(16px,1.35vw,19px);line-height:1.4;font-weight:600;color:var(--ink)}
+  .fmt p:not(.fmt-term).fmt-small{font-size:15px;color:#5d6674}
   .fmt-btn{margin-top:auto;padding-top:26px}
   .fmt .btn{display:block;width:100%;font-size:15px;padding:18px 20px;text-align:center}
   .case-grid{margin-top:34px;display:grid;gap:12px}
   .case{display:flex;flex-direction:column;border-radius:30px;background:#fff;color:var(--ink);padding:26px 24px 28px}
-  .case-top{display:flex;align-items:center;gap:14px;padding-bottom:22px;border-bottom:1px solid #e6e9ee}
-  .case-ava{flex:none;display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:#e9ecf1;color:#6b7482;font-size:26px;font-weight:600}
+  .case-photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;background:#e9ecf1;margin-bottom:20px}
   .case-name{font-size:clamp(26px,2.6vw,34px);line-height:1.05;font-weight:600;letter-spacing:-.04em}
   .case-prof{margin-top:6px;font-size:14px;line-height:1.35;color:#5d6674}
   .case-h{margin-top:22px;font-size:clamp(25px,2.4vw,31px);line-height:1.12;font-weight:700;letter-spacing:-.04em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;text-wrap:balance}
-  .case-dl{margin-top:22px;display:grid;gap:4px}
-  .case-dl dt{margin-top:14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#5d6674}
-  .case-dl dt:first-child{margin-top:0}
-  .case-dl dd{font-size:clamp(15px,1.25vw,17px);line-height:1.5;color:#3a4150;text-wrap:pretty}
-  .case-dl dd b{font-weight:700;color:#0b0b0b}
+  .case-text{margin-top:14px;font-size:clamp(15px,1.25vw,17px);line-height:1.5;color:#3a4150;text-wrap:pretty}
   .case-note{margin-top:20px;font-size:15px;color:#5d6674}
   .steps3{list-style:none;margin-top:34px;display:grid;gap:14px}
   .steps3>li{position:relative;border-radius:30px;background:#fff;color:var(--ink);padding:24px 24px 30px}
@@ -374,13 +433,10 @@
   .st-head i{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:#f1f4f8;font-style:normal;font-size:24px;line-height:1}
   .st-head span{font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#5d6674}
   .steps3>li:not(:last-child)::after{content:"";position:absolute;z-index:2;left:50%;bottom:-29px;width:44px;height:44px;margin-left:-22px;border-radius:50%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 5v14M6 13l6 6 6-6'/%3E%3C/svg%3E") center/20px 20px no-repeat,#000}
-  .steps3 .st-title{font-weight:700}
-  .st-list{list-style:none;margin-top:14px;display:grid;gap:12px}
-  .st-list li b{font-weight:700;color:#0b0b0b}
-  .st-list li{position:relative;padding-left:30px;font-size:clamp(16px,1.4vw,19px);line-height:1.45;font-weight:500;color:#1d2733;text-wrap:pretty}
-  .st-list li::before{content:"";position:absolute;left:0;top:.42em;width:12px;height:12px;border-radius:50%;background:#000}
   .steps3 p{margin-top:20px;font-size:clamp(17px,1.5vw,20px);line-height:1.45;font-weight:500;text-wrap:pretty}
   .consult .prof-cta{margin-top:48px}
+  .consult-note{margin-top:14px;text-align:center;font-size:16px;line-height:1.4;color:#b9c0cc;text-wrap:balance}
+  .consult .grad-text{background-image:var(--grad-light)}
   .faq-list{margin-top:34px;display:grid;gap:10px;max-width:960px}
   .faq-list details{border-radius:24px;background:#fff;padding:0 24px}
   .faq-list summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0;font-size:clamp(18px,1.6vw,21px);line-height:1.3;font-weight:600;letter-spacing:-.02em}
@@ -404,16 +460,11 @@
     .faq-list{margin-top:48px}
     .foot .wrap{flex-direction:row;justify-content:space-between}
   }
-  .hero-stats .mom p{white-space:nowrap;font-size:clamp(11px,3.1vw,13px)}
-  @media (min-width:960px){.case-prof{min-height:2.7em}.case-h{min-height:3.6em}}
-  /* шаги консультации на ПК: 1 и 2 в ряд, 3 на всю ширину */
-  @media (min-width:900px){
-    .steps3{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
-    .steps3>li:nth-child(2)::after{display:none}
-    .steps3>li:nth-child(3){grid-column:1/-1;margin-top:0}
-    .steps3>li:nth-child(3)::before{content:"";position:absolute;z-index:2;left:calc(75% + 4px);top:-30px;width:44px;height:44px;margin-left:-22px;border-radius:50%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 5v14M6 13l6 6 6-6'/%3E%3C/svg%3E") center/20px 20px no-repeat,#000}
-    .st-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:16px;align-items:start}
-  }
+  .hero-stats{top:1%;gap:8px}
+  .hero-stats div.mom b{font-size:clamp(19px,5.4vw,28px)}
+  .hero-stats div.mom p{max-width:128px}
+  @media (min-width:960px){.case-h{min-height:2.3em}}
+  @media (min-width:600px) and (max-width:959px){.case-photo{max-width:420px}}
   /* ---------- блок: жизнь (две ленты, едут сами) ---------- */
   .life{position:relative;z-index:2;background:#fff;color:var(--ink);margin-top:-44px;padding:132px 0 72px;border-radius:0 0 36px 36px;overflow:hidden}
   .life .wrap{max-width:1240px}
@@ -448,12 +499,12 @@
     <div class="hero-left">
       <div class="hero-head">
         <p class="kicker">Авторское сопровождение Кати&nbsp;Полоз</p>
-        <h1><span class="grad-text">AI</span>&nbsp;бизнес&#8209;ассистент</h1>
+        <h1>Бизнес&#8209;ассистент</h1>
       </div>
-      <p class="lead">Освой профессию с&nbsp;нуля за&nbsp;6&nbsp;недель и&nbsp;выйди на&nbsp;доход от&nbsp;50.000₽ в&nbsp;месяц на&nbsp;удалёнке</p>
+      <p class="lead">Освой профессию с&nbsp;нуля за&nbsp;6&nbsp;недель и&nbsp;построй путь к&nbsp;первым 50.000₽ в&nbsp;месяц на&nbsp;удалёнке</p>
       <div class="cta"><div class="cta-in">
-        <a class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a>
-        <p class="intro">Расскажем, как конкретно тебе стать AI&nbsp;бизнес&#8209;ассистентом, а&nbsp;также раскроем нашу методику, как мы сопровождаем учеников до&nbsp;первой зарплаты</p>
+        <a data-goal="cta_hero" class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a>
+        <p class="intro">Разберу твою ситуацию лично и&nbsp;покажу, как выйти на&nbsp;первые 50+&nbsp;тысяч</p>
       </div></div>
     </div>
 
@@ -468,7 +519,7 @@
       <div class="hero-stats">
         <div><b>10+&nbsp;млн&nbsp;₽</b><p>заработала на&nbsp;ассистентстве за&nbsp;6&nbsp;лет</p></div>
         <div><b>6&nbsp;лет</b><p>мой опыт бизнес&#8209;ассистента на&nbsp;удалёнке</p></div>
-        <div class="mom"><b>Мама<br>в&nbsp;декрете</b><p>работаю 2&#8209;3&nbsp;часа в&nbsp;день</p></div>
+        <div class="mom"><b>Мама<br>в&nbsp;декрете</b><p>работаю 3&#8209;4&nbsp;часа в&nbsp;день и&nbsp;зарабатываю 80.000&#8209;120.000₽</p></div>
       </div>
       <img src="hero-katya.webp" width="1536" height="1024" alt="Катя Полоз">
     </div>
@@ -476,6 +527,7 @@
     <div class="stat-cards">
       <div class="stat-card"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M5 21 21 5M8 5h13v13"/></svg><b>10+&nbsp;млн&nbsp;₽</b><p>заработала за&nbsp;6&nbsp;лет</p><span>на&nbsp;ассистентстве</span></div>
       <div class="stat-card"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M5 21 21 5M8 5h13v13"/></svg><b>6&nbsp;лет</b><p>мой опыт бизнес&#8209;ассистента</p><span>на&nbsp;удалёнке, в&nbsp;офисе не&nbsp;больше месяца</span></div>
+      <div class="stat-card stat-wide">Сейчас я&nbsp;в&nbsp;декрете, работаю 3&#8209;4&nbsp;часа в&nbsp;день и&nbsp;зарабатываю <b>80.000&#8209;120.000₽</b></div>
     </div>
   </div>
 </header>
@@ -526,7 +578,6 @@
         <p>Все задания ты&nbsp;делаешь для&nbsp;одной сферы бизнеса, поэтому к&nbsp;4&#8209;й неделе у&nbsp;тебя <b>цельное портфолио по&nbsp;моему шаблону</b>.</p>
       </article>
     </div>
-    <div class="prof-cta"><div class="cta-in"><a class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a><p class="intro">Расскажем, как конкретно тебе стать AI&nbsp;бизнес&#8209;ассистентом, а&nbsp;также раскроем нашу методику, как мы сопровождаем учеников до&nbsp;первой зарплаты</p></div></div>
   </div>
 </section>
 
@@ -545,62 +596,64 @@
       <li>Заработала больше <b class="g">10&nbsp;миллионов рублей</b> за&nbsp;6&nbsp;лет</li>
       <li>У&nbsp;меня своё агентство по&nbsp;подбору персонала</li>
       <li>Руководила командой ассистентов, потом отделом обучения и&nbsp;два года учила новых сотрудников</li>
+      <li>Обучила больше <b class="g">70</b> бизнес&#8209;ассистентов</li>
       <li>До декрета работала на&nbsp;себя и&nbsp;зарабатывала <b class="g">200.000&#8209;250.000₽ в&nbsp;месяц</b> за&nbsp;4&#8209;6&nbsp;часов в&nbsp;день из&nbsp;дома</li>
       <li>Строила систему мотивации для&nbsp;офтальмологической клиники на&nbsp;<b class="g">200&nbsp;сотрудников</b></li>
-      <li>Сейчас я&nbsp;в&nbsp;декрете: работаю 2&#8209;3&nbsp;часа в&nbsp;день и&nbsp;зарабатываю <b class="g">120.000₽</b> как бизнес&#8209;ассистент</li>
+      <li>Сейчас я&nbsp;в&nbsp;декрете, работаю 3&#8209;4&nbsp;часа в&nbsp;день и&nbsp;зарабатываю <b class="g">80.000&#8209;120.000₽</b></li>
     </ol>
-    <div class="prof-cta"><div class="cta-in"><a class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a><p class="intro">Расскажем, как конкретно тебе стать AI&nbsp;бизнес&#8209;ассистентом, а&nbsp;также раскроем нашу методику, как мы сопровождаем учеников до&nbsp;первой зарплаты</p></div></div>
   </div>
 </section>
 
 <section class="prof" id="profession">
   <div class="wrap">
     <h2>Сколько можно зарабатывать?</h2>
-    <p class="prof-sub">По&nbsp;моему опыту, опыту учениц и&nbsp;коллег</p>
+    <p class="prof-sub">Доход зависит от&nbsp;того, со&nbsp;сколькими руководителями ты&nbsp;работаешь</p>
     <div class="nums">
-      <div class="num" data-n="1">
-        <div class="num-top"><span class="lvl">Уровень 1</span><span class="bars" aria-hidden="true"><s></s><s></s></span></div>
-        <h3>Начинающий ассистент</h3>
-        <b>30.000&#8209;50.000₽ в&nbsp;месяц</b>
-        <p>Первый проект, на&nbsp;3&#8209;4&nbsp;часа в&nbsp;день</p>
-      </div>
-      <div class="num top" data-n="2">
-        <div class="num-top"><span class="lvl">Уровень 2</span><span class="bars" aria-hidden="true"><s></s><s></s></span></div>
-        <h3>Ассистент с&nbsp;опытом</h3>
-        <b>70.000&#8209;80.000₽ в&nbsp;месяц</b>
-        <p>Через полгода или&nbsp;год работы</p>
-      </div>
+      <div class="num" data-n="1"><h3>1&nbsp;руководитель</h3><b>30&#8209;50 тыс.&nbsp;₽</b><i class="per">в&nbsp;месяц</i><p>Первый проект, 3&#8209;4&nbsp;часа в&nbsp;день</p></div>
+      <div class="num" data-n="2"><h3>2&nbsp;руководителя</h3><b>70&#8209;80 тыс.&nbsp;₽</b><i class="per">в&nbsp;месяц</i><p>Обычно через полгода или&nbsp;год</p></div>
+      <div class="num" data-n="3"><h3>3&nbsp;руководителя</h3><b>100&#8209;130 тыс.&nbsp;₽</b><i class="per">в&nbsp;месяц</i><p>Когда задачи занимают у&nbsp;тебя уже меньше времени</p></div>
+      <div class="num top" data-n="4"><h3>Бизнес&#8209;координатор</h3><b>200&#8209;300 тыс.&nbsp;₽</b><i class="per">в&nbsp;месяц</i><p>2&#8209;3&nbsp;проекта по&nbsp;80&#8209;120 тыс.: ведёшь процессы и&nbsp;команду руководителя</p></div>
     </div>
+    <p class="prof-note">С&nbsp;опытом ты&nbsp;выполняешь задачи быстрее и&nbsp;проще, поэтому сможешь брать больше проектов, если захочешь зарабатывать больше</p>
 
-    <h2 class="h2-2">Почему выбирают профессию <span class="grad-text">AI</span>&nbsp;бизнес&#8209;ассистента?</h2>
+    <h2 class="h2-2">Почему выбирают профессию бизнес&#8209;ассистента?</h2>
     <div class="reasons">
       <div class="reason"><h3><i class="ic">🌍</i>Удалёнка</h3><p>Работаешь из&nbsp;дома или из&nbsp;любой точки мира, в&nbsp;своём ритме.</p></div>
-      <div class="reason"><h3><i class="ic">🚪</i>Низкий порог входа</h3><p>Не&nbsp;нужны код, дизайн и&nbsp;английский, а&nbsp;опыт администратора или менеджера пригодится с&nbsp;первого дня.</p></div>
+      <div class="reason"><h3><i class="ic">🚪</i>Можно без опыта ассистента</h3><p>Если ты&nbsp;была администратором, продавцом или работала в&nbsp;поддержке, ты&nbsp;уже умеешь общаться с&nbsp;людьми и&nbsp;держать в&nbsp;голове много дел. Но&nbsp;даже если у&nbsp;тебя вообще не&nbsp;было такого опыта, начнём с&nbsp;нуля: всему нужному научишься на&nbsp;программе.</p></div>
       <div class="reason"><h3><i class="ic">⏱️</i>3&#8209;4&nbsp;часа в&nbsp;день</h3><p>Один проект занимает полдня, его можно совмещать с&nbsp;декретом или основной работой.</p></div>
-      <div class="reason"><h3><i class="ic">📈</i>Спрос</h3><p>Малый бизнес тонет в&nbsp;мелких задачах, и&nbsp;предпринимателю нужен человек, который снимет с&nbsp;него рутину.</p></div>
-      <div class="reason"><h3><i class="ic">🚀</i>Карьера</h3><p>От&nbsp;первого проекта до&nbsp;70.000&#8209;80.000₽ в&nbsp;месяц через полгода или&nbsp;год.</p></div>
+      <div class="reason"><h3><i class="ic">🤝</i>Стабильно и&nbsp;вдолгую</h3><p>Руководителю сложно расстаться с&nbsp;хорошим ассистентом, поэтому проект не&nbsp;заканчивается через пару недель.</p></div>
+      <div class="reason"><h3><i class="ic">🙅‍♀️</i>Без продаж и&nbsp;обзвона</h3><p>Ты&nbsp;помогаешь руководителю, а&nbsp;не&nbsp;продаёшь и&nbsp;не&nbsp;звонишь по&nbsp;холодной базе.</p></div>
       <div class="reason"><h3><i class="ic">🤖</i>ИИ</h3><p>Нейросети делают черновую работу, а&nbsp;решения и&nbsp;ответственность остаются за&nbsp;тобой, поэтому ты&nbsp;успеваешь больше.</p></div>
     </div>
 
-    <div class="prof-cta"><div class="cta-in"><a class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a><p class="intro">Расскажем, как конкретно тебе стать AI&nbsp;бизнес&#8209;ассистентом, а&nbsp;также раскроем нашу методику, как мы сопровождаем учеников до&nbsp;первой зарплаты</p></div></div>
+    <div class="prof-cta"><div class="cta-in"><a data-goal="cta_income" class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a><p class="intro">Разберу твою ситуацию лично и&nbsp;покажу, как выйти на&nbsp;первые 50+&nbsp;тысяч</p></div></div>
   </div>
 </section>
 
 <section class="duties" id="duties">
   <div class="wrap">
-    <h2>Чем занимается бизнес&#8209;ассистент?</h2>
-    <p class="duties-sub">Ассистент работает на&nbsp;одного руководителя и&nbsp;забирает себе его рутину, чтобы тот занимался ростом бизнеса.</p>
+    <h2>Чему ты&nbsp;научишься?</h2>
 
-    <ul class="tasks">
-        <li class="task"><h3><i>🗓️</i>Ведёт календарь и&nbsp;задачи руководителя</h3><img src="duty-1.webp" alt="Календарь руководителя и список задач в Google Календаре" loading="lazy"></li>
-        <li class="task"><h3><i>💬</i>Разбирает почту и&nbsp;мессенджеры, организует созвоны</h3><img src="duty-2.webp" alt="Разобранная почта, рабочий чат и напоминание о созвоне" loading="lazy"></li>
-        <li class="task"><h3><i>📊</i>Готовит документы, отчёты и&nbsp;презентации</h3><img src="duty-3.webp" alt="Отчёт, презентация и дашборд" loading="lazy"></li>
-        <li class="task"><h3><i>✈️</i>Ищет подрядчиков, организует встречи и&nbsp;поездки</h3><img src="duty-4.webp" alt="Таблица подрядчиков, посадочный талон и бронь отеля" loading="lazy"></li>
-        <li class="task"><h3><i>📚</i>Собирает базы знаний и&nbsp;регламенты для&nbsp;команды</h3><img src="duty-5.webp" alt="База знаний команды в Notion" loading="lazy"></li>
-        <li class="task task-ai"><h3><i>🤖</i>Работает с&nbsp;искусственным интеллектом</h3><div class="ai-text"><p>Задачи, на&nbsp;которые раньше уходило несколько часов, с&nbsp;нейросетью <b>занимают 15&#8209;20&nbsp;минут.</b></p><p>Один раз учишься правильно ставить ей задачи, и&nbsp;у&nbsp;тебя появляется <b>карманный помощник</b>: черновую работу делает он, а&nbsp;решения остаются за&nbsp;тобой.</p></div></li>
-      </ul>
+    <ul class="skills">
+      <li class="skill"><div class="skill-media duo"><img src="duty-1.webp" alt="Календарь и список задач руководителя" loading="lazy"><img src="duty-2.webp" alt="Разобранная почта и рабочий чат" loading="lazy"></div><h3>Наводить порядок в&nbsp;делах руководителя</h3><p>Разберёшь почту и&nbsp;мессенджеры, соберёшь все задачи в&nbsp;одно место и&nbsp;спланируешь неделю так, что&nbsp;встречи не&nbsp;накладываются и&nbsp;ничего не&nbsp;теряется.</p></li>
+      <li class="skill"><div class="skill-media"><img src="duty-3.webp" alt="Отчёт, презентация и дашборд" loading="lazy"></div><h3>Делать отчёты, дашборды и&nbsp;презентации</h3><p>Превратишь разрозненные цифры в&nbsp;одну понятную страницу, соберёшь сильную презентацию и&nbsp;базу знаний, где&nbsp;команда сама находит нужное.</p></li>
+      <li class="skill"><div class="skill-media"><img src="duty-4.webp" alt="Таблица подрядчиков, посадочный талон и бронь отеля" loading="lazy"></div><h3>Управлять задачами команды и&nbsp;подрядчиками</h3><p>Будешь следить за&nbsp;сроками, проводить планёрки по&nbsp;делу, подбирать подрядчиков, помогать с&nbsp;наймом и&nbsp;организовывать встречи и&nbsp;поездки.</p></li>
+      <li class="skill"><div class="skill-media"><img src="skill-ai.webp" alt="Пример: нейросеть составляет план встречи из заметок" loading="lazy"></div><h3>Работать с&nbsp;нейросетями</h3><p>Настроим их&nbsp;с&nbsp;нуля. Научишься ставить задачу так, чтобы получать готовый черновик письма, плана или таблицы, и&nbsp;делать за&nbsp;15&#8209;20 минут то, на&nbsp;что&nbsp;уходили часы.</p></li>
+      <li class="skill"><div class="skill-media quad"><img src="port-1.webp" alt="Пример работы из портфолио" loading="lazy"><img src="port-3.webp" alt="Пример работы из портфолио" loading="lazy"><img src="port-4.webp?v=2" alt="Пример работы из портфолио" loading="lazy"><img src="port-5.webp" alt="Пример работы из портфолио" loading="lazy"></div><h3>Собирать сильное резюме и&nbsp;портфолио</h3><p>Распакуем твой&nbsp;прошлый опыт и&nbsp;соберём 6 работ: среди них календарь, задачник, регламент и&nbsp;презентация. Покажешь не&nbsp;слова, а&nbsp;то, что&nbsp;умеешь.</p></li>
+      <li class="skill"><div class="skill-media"><img src="skill-search.webp" alt="Пример отклика на вакансию бизнес-ассистента" loading="lazy"></div><h3>Находить проекты</h3><p>hh.ru, 40 телеграм-чатов с&nbsp;вакансиями, база предпринимателей, рассылка через ChatGPT. Понадобится ещё&nbsp;один проект&nbsp;— ты&nbsp;знаешь, где&nbsp;его искать.</p></li>
+      <li class="skill"><div class="skill-media"><img src="skill-interview.webp" alt="Пример видеособеседования с заметками" loading="lazy"></div><h3>Проходить собеседования</h3><p>Узнаешь, о&nbsp;чём спрашивают предприниматели, как&nbsp;рассказать о&nbsp;себе и&nbsp;показать портфолио, чтобы звучать уверенно и&nbsp;профессионально.</p></li>
+    </ul>
 
-    <p class="p-final">Всему этому ты&nbsp;научишься на&nbsp;программе и&nbsp;выйдешь на&nbsp;проекты <span>от&nbsp;30.000₽ до&nbsp;150.000₽</span></p>
+    <div class="goal">
+      <div class="goal-text">
+        <p class="goal-lead">И&nbsp;наконец:</p>
+        <h3>Стать незаменимым человеком для&nbsp;руководителя</h3>
+        <ol><li><i aria-hidden="true">🗓️</i>Порядок</li><li><i aria-hidden="true">📊</i>Документы</li><li><i aria-hidden="true">🤝</i>Команда</li><li><i aria-hidden="true">🤖</i>Нейросети</li><li><i aria-hidden="true">🗂️</i>Портфолио</li><li><i aria-hidden="true">🔎</i>Поиск</li><li><i aria-hidden="true">🚀</i>Первый&nbsp;проект</li></ol>
+      </div>
+      <div class="goal-photo"><img src="katya-banner.webp" width="1200" height="1600" alt="Катя Полоз работает за ноутбуком у бассейна" loading="lazy"></div>
+    </div>
+
+    <p class="p-final">Всему этому ты&nbsp;научишься на&nbsp;программе и&nbsp;сможешь брать проекты за&nbsp;<span>30.000&#8209;50.000₽</span></p>
     <div class="fit-row">
         <div class="fit">
           <h3>Подходит тебе</h3>
@@ -614,12 +667,11 @@
           <ul>
             <li>опыт работы ассистентом</li>
             <li>профильное образование</li>
-            <li>код и&nbsp;английский</li>
+            <li>умение разбираться в&nbsp;сложных программах</li>
           </ul>
         </div>
       </div>
 
-        <div class="prof-cta"><div class="cta-in"><a class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a><p class="intro">Расскажем, как конкретно тебе стать AI&nbsp;бизнес&#8209;ассистентом, а&nbsp;также раскроем нашу методику, как мы сопровождаем учеников до&nbsp;первой зарплаты</p></div></div>
   </div>
 </section>
 
@@ -629,20 +681,51 @@
 
     <div class="p-stats">
       <div class="p-stat"><b>6&nbsp;недель</b><span>обучения и&nbsp;неделя предобучения</span></div>
+      <div class="p-stat"><b>5&nbsp;модулей</b><span>в&nbsp;программе</span></div>
       <div class="p-stat"><b>3&nbsp;разбора</b><span>со&nbsp;мной на&nbsp;созвоне, раз в&nbsp;две недели</span></div>
       <div class="p-stat"><b>Сертификат</b><span>именной, после итогового задания</span></div>
     </div>
+    <p class="fmt-note">Разбор резюме есть не&nbsp;во&nbsp;всех форматах участия.</p>
 
-    <div class="steps">
-      <article class="step"><p class="when">До старта</p><h3>Предобучение</h3><p>Понимаешь, где в&nbsp;бизнесе нужен ассистент, и&nbsp;выбираешь сферу для своего портфолио.</p></article>
-      <article class="step"><p class="when">Неделя 1</p><h3>Время и&nbsp;входящие руководителя</h3><p>Ведёшь календарь, задачи и&nbsp;почту руководителя так, что он перестаёт держать всё в&nbsp;голове.</p></article>
-      <article class="step"><p class="when">Неделя 2</p><h3>Документы, отчёты и&nbsp;презентации</h3><p>Собираешь отчёт, регламент бизнес-процесса и&nbsp;презентацию, которые сразу идут в&nbsp;портфолио.</p></article>
-      <article class="step"><p class="when">Неделя 3</p><h3>Команда, подрядчики и&nbsp;поездки</h3><p>Берёшь на&nbsp;себя подрядчиков, встречи и&nbsp;поездки и&nbsp;собираешь базу знаний для&nbsp;команды.</p></article>
-      <article class="step"><p class="when">Конец 3-й недели</p><h3>Практика с&nbsp;нейросетями у&nbsp;приглашённых экспертов</h3><p>Вместе с&nbsp;экспертами настраиваешь нейросети с&nbsp;нуля и&nbsp;отдаёшь им черновую работу.</p></article>
-      <article class="step"><p class="when">Неделя 4</p><h3>Резюме и&nbsp;портфолио</h3><p>Собираешь резюме и&nbsp;портфолио по&nbsp;моему шаблону, с&nbsp;ними зовут на&nbsp;собеседования.</p></article>
-      <article class="step"><p class="when">Недели 5&#8209;6</p><h3>Поиск проекта</h3><p>Ищешь проект на&nbsp;hh.ru, в&nbsp;Telegram и&nbsp;через базу предпринимателей, проходишь первые собеседования и&nbsp;сдаёшь итоговое задание на&nbsp;сертификат.</p></article>
+    <div class="mods">
+      <article class="mod">
+        <h3><i>0.</i> Предобучение: начинаем сразу</h3>
+        <p class="mod-when">Неделя до&nbsp;старта</p>
+        <div class="mod-body"><ul class="mod-list"><li>Как устроен малый бизнес и&nbsp;зачем руководителю ассистент</li><li>Тест на&nbsp;типаж</li><li>Самопрезентация и&nbsp;мини-эссе</li><li>Выбор сферы для портфолио</li><li>Разовые задачи: презентация, таблица, чат-бот, сайт</li></ul><p class="mod-res"><span>Результат:</span>понимаешь профессию и&nbsp;свой типаж и&nbsp;<b>можешь заработать первые 2&#8209;3&nbsp;тысячи</b></p></div>
+      </article>
+      <article class="mod">
+        <h3><i>1.</i> Порядок в&nbsp;делах руководителя</h3>
+        <p class="mod-when">Неделя 1</p>
+        <div class="mod-body"><ul class="mod-list"><li>Планирование и&nbsp;календарь</li><li>Задачи руководителя</li><li>Почта и&nbsp;коммуникации</li><li>Ускоряем работу через нейросети</li><li>Домашние задания идут в&nbsp;портфолио</li></ul><p class="mod-res"><span>Результат:</span><b>наводишь порядок</b> в&nbsp;календаре, задачах и&nbsp;почте</p></div>
+        <div class="mod-shots"><img src="duty-1.webp" alt="Календарь руководителя" loading="lazy"><img src="duty-2.webp" alt="Почта и рабочий чат" loading="lazy"><img src="port-1.webp" alt="Календарь из портфолио" loading="lazy"><img src="port-2.webp" alt="Задачник из портфолио" loading="lazy"></div>
+      </article>
+      <article class="mod">
+        <h3><i>2.</i> Документы и&nbsp;презентации</h3>
+        <p class="mod-when">Неделя 2</p>
+        <div class="mod-body"><ul class="mod-list"><li>Таблицы и&nbsp;документы для бизнеса</li><li>Отчёт</li><li>Дашборд: одна страница с&nbsp;главными цифрами</li><li>Презентация</li></ul><p class="mod-res"><span>Результат:</span><b>сама собираешь отчёт, дашборд и&nbsp;презентацию</b></p></div>
+        <div class="mod-shots"><img src="duty-3.webp" alt="Отчёт, презентация и дашборд" loading="lazy"><img src="port-3.webp" alt="Отчёт из портфолио" loading="lazy"><img src="port-5.webp" alt="Презентация из портфолио" loading="lazy"></div>
+      </article>
+      <article class="mod">
+        <h3><i>3.</i> Бизнес&#8209;задачи</h3>
+        <p class="mod-when">Неделя 3</p>
+        <div class="mod-body"><ul class="mod-list"><li>Контроль задач команды</li><li>Подрядчики</li><li>Встречи и&nbsp;мероприятия</li><li>Поездки</li><li>Помощь с&nbsp;наймом</li><li>База знаний для команды</li><li>Встреча с&nbsp;экспертами: настраиваем нейросети с&nbsp;нуля</li></ul><p class="mod-res"><span>Результат:</span><b>берёшь на&nbsp;себя команду, подрядчиков и&nbsp;поездки</b></p></div>
+        <div class="mod-shots"><img src="duty-4.webp" alt="Подрядчики и поездки" loading="lazy"><img src="duty-5.webp" alt="База знаний команды" loading="lazy"><img src="port-6.webp" alt="База знаний из портфолио" loading="lazy"></div>
+      </article>
+      <article class="mod">
+        <h3><i>4.</i> Упаковка себя</h3>
+        <p class="mod-when">Неделя 4</p>
+        <div class="mod-body"><ul class="mod-list"><li>Распаковка прошлого опыта</li><li>Разбор вакансий</li><li>Продающее резюме</li><li>Портфолио из&nbsp;6&nbsp;работ по&nbsp;шаблону</li><li>С&nbsp;середины недели первые отклики</li></ul><p class="mod-res"><span>Результат:</span><b>готовые резюме и&nbsp;портфолио</b></p></div>
+        <div class="mod-shots"><img src="port-1.webp" alt="Календарь из портфолио" loading="lazy"><img src="port-2.webp" alt="Задачник из портфолио" loading="lazy"><img src="port-3.webp" alt="Отчёт из портфолио" loading="lazy"><img src="port-4.webp?v=2" alt="Регламент из портфолио" loading="lazy"></div>
+      </article>
+      <article class="mod">
+        <h3><i>5.</i> Поиск проекта</h3>
+        <p class="mod-when">Недели 5&#8209;6</p>
+        <div class="mod-body"><ul class="mod-list"><li>Выбираешь, сколько проектов брать: один, два или три</li><li>Отклики на&nbsp;hh.ru и&nbsp;в&nbsp;телеграм-чатах</li><li>Сопроводительное письмо</li><li>Письма предпринимателям из&nbsp;базы через ChatGPT</li><li>Подготовка к&nbsp;собеседованию</li><li>Итоговое задание на&nbsp;сертификат</li></ul><p class="mod-res"><span>Результат:</span><b>идёшь на&nbsp;собеседования</b> и&nbsp;получаешь именной сертификат</p></div>
+        <div class="mod-shots"><img src="skill-search.webp" alt="Вакансия и отклик" loading="lazy"><img src="skill-interview.webp" alt="Собеседование по видеосвязи" loading="lazy"></div>
+      </article>
     </div>
-      <div class="prof-cta"><div class="cta-in"><a class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a><p class="intro">Расскажем, как конкретно тебе стать AI&nbsp;бизнес&#8209;ассистентом, а&nbsp;также раскроем нашу методику, как мы сопровождаем учеников до&nbsp;первой зарплаты</p></div></div>
+    <p class="program-total">Твои первые 50.000₽ = один проект за&nbsp;50&nbsp;тысяч или два поменьше</p>
+      <div class="prof-cta"><div class="cta-in"><a data-goal="cta_program" class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a><p class="intro">Разберу твою ситуацию лично и&nbsp;покажу, как выйти на&nbsp;первые 50+&nbsp;тысяч</p></div></div>
   </div>
 </section>
 <section class="bonuses" id="bonuses">
@@ -653,7 +736,6 @@
       <article class="bonus"><h3><i>🎓</i>Дополнительные уроки</h3><p>Подборка бесплатных курсов по&nbsp;сайтам, дизайну и&nbsp;воронкам продаж и&nbsp;уроки по&nbsp;интерфейсам сервисов.</p></article>
       <article class="bonus"><h3><i>♾️</i>Доступ к&nbsp;урокам навсегда</h3><p>Все уроки остаются у&nbsp;тебя в&nbsp;закрытом Telegram-канале. Возвращаешься к&nbsp;ним, когда выйдешь на&nbsp;первый проект.</p></article>
     </div>
-    <div class="prof-cta"><div class="cta-in"><a class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a><p class="intro">Расскажем, как конкретно тебе стать AI&nbsp;бизнес&#8209;ассистентом, а&nbsp;также раскроем нашу методику, как мы сопровождаем учеников до&nbsp;первой зарплаты</p></div></div>
   </div>
 </section>
 <section class="resume" id="resume">
@@ -670,7 +752,6 @@
       <p class="cv-label">Портфолио</p>
       <ul class="cv-port"><li><img src="port-1.webp" alt="Календарь" loading="lazy"><span>Календарь</span></li><li><img src="port-2.webp" alt="Задачник" loading="lazy"><span>Задачник</span></li><li><img src="port-3.webp" alt="Отчёт" loading="lazy"><span>Отчёт</span></li><li><img src="port-4.webp?v=2" alt="Регламент" loading="lazy"><span>Регламент</span></li><li><img src="port-5.webp" alt="Презентация" loading="lazy"><span>Презентация</span></li><li><img src="port-6.webp" alt="База знаний" loading="lazy"><span>База знаний</span></li></ul>
     </div>
-    <div class="prof-cta"><div class="cta-in"><a class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a><p class="intro">Расскажем, как конкретно тебе стать AI&nbsp;бизнес&#8209;ассистентом, а&nbsp;также раскроем нашу методику, как мы сопровождаем учеников до&nbsp;первой зарплаты</p></div></div>
   </div>
 </section>
 
@@ -679,31 +760,32 @@
     <h2>Как устроено сопровождение?</h2>
     <div class="sup-grid">
       <article class="bonus"><h3><i>👩‍🏫</i>Разборы со&nbsp;мной на&nbsp;созвоне</h3><p>Раз в&nbsp;две недели созваниваемся и&nbsp;разбираем всё, на&nbsp;чём ты&nbsp;застряла: задания, резюме, отклики, первые собеседования. Уходишь с&nbsp;созвона с&nbsp;готовым решением.</p><p class="bonus-accent">3&nbsp;разбора за&nbsp;обучение</p></article>
-      <article class="bonus"><h3><i>✅</i>Наставник проверяет задания</h3><p>Обратная связь от&nbsp;наставника по&nbsp;каждому домашнему заданию, резюме и&nbsp;откликам, чтобы ты отточила каждый навык до&nbsp;уровня, за&nbsp;который платят предприниматели.</p></article>
+      <article class="bonus"><h3><i>✅</i>Наставница проверяет задания</h3><p>Моя ученица созванивается с&nbsp;тобой на&nbsp;15&nbsp;минут после оплаты, проверяет задания и&nbsp;отвечает в&nbsp;чате.</p></article>
       <article class="bonus"><h3><i>🧠</i>Практика с&nbsp;нейросетями у&nbsp;приглашённых экспертов</h3><p>Приглашённые эксперты с&nbsp;нуля учат отдавать нейросетям большую часть задач ассистента: от&nbsp;разбора почты и&nbsp;писем до&nbsp;отчётов, презентаций и&nbsp;поиска проектов через базу предпринимателей.</p></article>
-      <article class="bonus"><h3><i>💬</i>Вопросы в&nbsp;чате</h3><p>Задаёшь любой вопрос по&nbsp;обучению в&nbsp;чате, а&nbsp;наставник или я&nbsp;отвечаем голосовым или&nbsp;текстом.</p></article>
+      <article class="bonus"><h3><i>💬</i>Вопросы в&nbsp;чате</h3><p>Задаёшь любой вопрос по&nbsp;обучению в&nbsp;чате, а&nbsp;наставница или я&nbsp;отвечаем голосовым или&nbsp;текстом.</p></article>
       <article class="bonus"><h3><i>📚</i>База всех ответов</h3><p>Ответы на&nbsp;твои вопросы и&nbsp;вопросы других учениц собраны в&nbsp;одном месте и&nbsp;не&nbsp;теряются. В&nbsp;любой момент возвращаешься, переслушиваешь или перечитываешь и&nbsp;решаешь свою задачу.</p></article>
-      <article class="bonus"><h3><i>🏆</i>Созвон в&nbsp;конце потока</h3><p>В&nbsp;конце потока я&nbsp;лично созваниваюсь с&nbsp;ученицами, которые сделали все задания и&nbsp;пришли на&nbsp;каждый разбор.</p></article>
+      <article class="bonus"><h3><i>🏆</i>Созвон в&nbsp;конце потока</h3><p>Всем, кто выполнит все задания и&nbsp;придёт на&nbsp;все разборы,&nbsp;— личный созвон со&nbsp;мной и&nbsp;консультация по&nbsp;карьере ассистента.</p></article>
+      <article class="bonus bonus-wide"><h3><i>🤝</i>Помощь с&nbsp;работой</h3><ul class="job-list"><li>Своё агентство по&nbsp;подбору персонала</li><li>Сотрудничество с&nbsp;другими агентствами</li><li>Ученицы первыми в&nbsp;очереди на&nbsp;вакансии</li><li>База предпринимателей</li><li>40&nbsp;чатов с&nbsp;онлайн&#8209;вакансиями</li></ul></article>
     </div>
-    <div class="prof-cta"><div class="cta-in"><a class="btn" href="#consult">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a><p class="intro">Расскажем, как конкретно тебе стать AI&nbsp;бизнес&#8209;ассистентом, а&nbsp;также раскроем нашу методику, как мы сопровождаем учеников до&nbsp;первой зарплаты</p></div></div>
+    <p class="fmt-note">Разбор резюме есть не&nbsp;во&nbsp;всех форматах участия.</p>
   </div>
 </section>
 <section class="formats" id="formats">
   <div class="wrap">
     <h2>Формат сопровождения</h2>
     <div class="fmt-grid">
-      <article class="fmt"><h3>Сопровождение до&nbsp;бизнес&#8209;ассистента</h3><p class="fmt-term">6&nbsp;недель</p><p class="fmt-calls">3&nbsp;разбора со&nbsp;мной на&nbsp;созвоне</p><p>За&nbsp;6&nbsp;недель осваиваешь профессию и&nbsp;собираешь резюме с&nbsp;портфолио. Выходишь на&nbsp;первые собеседования на&nbsp;проекты за&nbsp;30.000&#8209;50.000₽ в&nbsp;месяц.</p><div class="fmt-btn"><a class="btn" href="#consult">Записаться на&nbsp;консультацию</a></div></article>
+      <article class="fmt"><h3>Сопровождение до&nbsp;бизнес&#8209;ассистента</h3><div class="fmt-pills"><p class="fmt-term">6&nbsp;недель</p><p class="fmt-term">Мини&#8209;группа</p></div><p class="fmt-calls">3&nbsp;разбора со&nbsp;мной на&nbsp;созвоне</p><p>За&nbsp;6&nbsp;недель осваиваешь профессию и&nbsp;собираешь резюме с&nbsp;портфолио. Выходишь на&nbsp;первые собеседования на&nbsp;проекты за&nbsp;30.000&#8209;50.000₽ в&nbsp;месяц.</p><p class="fmt-small">Разбор резюме есть не&nbsp;во&nbsp;всех форматах участия.</p><div class="fmt-btn"><a data-goal="cta_format" class="btn" href="#consult">Записаться на&nbsp;консультацию</a></div></article>
     </div>
   </div>
 </section>
 
 <section class="cases" id="cases">
   <div class="wrap">
-    <h2>Как мои ученицы нашли первые проекты</h2>
+    <h2>Как мои ученицы нашли первые проекты?</h2>
     <div class="case-grid">
-      <article class="case"><div class="case-top"><div><h3 class="case-name">Лена</h3><p class="case-prof">Работала организатором в&nbsp;сфере культуры</p></div></div><h4 class="case-h">Первый проект за&nbsp;35.000₽ ещё во&nbsp;время обучения</h4><dl class="case-dl"><dt>С чем пришла</dt><dd>Работала в&nbsp;офисе на&nbsp;полный день за&nbsp;40.000₽. Хотела подработку на&nbsp;удалёнке, а&nbsp;потом уйти из&nbsp;офиса совсем.</dd><dt>Что получила</dt><dd>Проект за&nbsp;<b>35.000₽ на&nbsp;3&#8209;4&nbsp;часа в&nbsp;день</b>, который совмещает с&nbsp;основной работой. Через <b>2&#8209;3&nbsp;месяца оплата вырастет до&nbsp;50.000₽</b>.</dd><dt>Дальше</dt><dd>Второй проект за&nbsp;50.000₽ и&nbsp;уход из&nbsp;офиса.</dd></dl></article>
-      <article class="case"><div class="case-top"><div><h3 class="case-name">Катя</h3><p class="case-prof">Была в&nbsp;декрете, до&nbsp;этого учитель в&nbsp;школе</p></div></div><h4 class="case-h">40.000₽ из&nbsp;дома, пока сын спит</h4><dl class="case-dl"><dt>С чем пришла</dt><dd>В&nbsp;школе получала 33.000₽ с&nbsp;переработками. Искала работу на&nbsp;удалёнке, чтобы обеспечивать себя и&nbsp;ребёнка и&nbsp;быть рядом с&nbsp;ним.</dd><dt>Что получила</dt><dd>Проект за&nbsp;<b>40.000₽ на&nbsp;4&nbsp;часа в&nbsp;день</b>. Созвонов минимум, работает, когда ей удобно.</dd><dt>Дальше</dt><dd>Второй проект за&nbsp;50.000₽, когда сын пойдёт в&nbsp;сад.</dd></dl></article>
-      <article class="case"><div class="case-top"><div><h3 class="case-name">Оля</h3><p class="case-prof">Работала менеджером по&nbsp;продажам и&nbsp;администратором</p></div></div><h4 class="case-h">155.000₽ на&nbsp;удалёнке с&nbsp;двух проектов</h4><dl class="case-dl"><dt>С чем пришла</dt><dd>Получала 110.000₽ в&nbsp;офисе и&nbsp;совмещала несколько должностей. Хотела уйти на&nbsp;удалёнку и&nbsp;зарабатывать 150.000&#8209;200.000₽.</dd><dt>Что получила</dt><dd>Первый проект за&nbsp;<b>70.000₽</b>, через 2&nbsp;месяца второй за&nbsp;<b>85.000₽</b>. Оба <b>по&nbsp;3&#8209;4&nbsp;часа в&nbsp;день</b> почти без созвонов.</dd><dt>Дальше</dt><dd>Третий проект за&nbsp;100.000₽ и&nbsp;доход 250.000₽.</dd></dl></article>
+      <article class="case"><img class="case-photo" src="case-katya.webp" style="object-position:50% 22%" alt="Катя" loading="lazy"><h3 class="case-name">Катя</h3><p class="case-prof">Мама в&nbsp;декрете</p><h4 class="case-h">Один проект, 30.000₽ в&nbsp;месяц</h4><p class="case-text">Было 2&#8209;3&nbsp;часа в&nbsp;день и&nbsp;желание иметь свой доход.</p><p class="case-text">Рабочие 2&#8209;3&nbsp;часа идут не&nbsp;подряд, а&nbsp;распределены по&nbsp;дню.</p></article>
+      <article class="case"><img class="case-photo" src="case-vika.webp" style="object-position:50% 15%" alt="Вика" loading="lazy"><h3 class="case-name">Вика</h3><p class="case-prof">Студентка</p><h4 class="case-h">Итого 70.000₽ в&nbsp;месяц</h4><p class="case-text">2&#8209;3&nbsp;часа вечером и&nbsp;1&#8209;2&nbsp;часа в&nbsp;течение дня, совмещает с&nbsp;учёбой.</p><p class="case-text">Сначала один проект за&nbsp;30.000₽, через 2&nbsp;месяца второй за&nbsp;40.000₽.</p><p class="case-text">У&nbsp;Вики получилось быстрее обычного.</p></article>
+      <article class="case"><img class="case-photo" src="case-nastya.webp" style="object-position:50% 55%" alt="Настя" loading="lazy"><h3 class="case-name">Настя</h3><p class="case-prof">Хотела сменить работу</p><h4 class="case-h">150.000₽ в&nbsp;месяц через 4&nbsp;месяца</h4><p class="case-text">Три проекта по&nbsp;50.000₽, это верхняя планка за&nbsp;проект.</p><p class="case-text">Поначалу это полный рабочий день, с&nbsp;опытом 5&#8209;6&nbsp;часов в&nbsp;среднем.</p></article>
     </div>
     <p class="case-note">Результаты и&nbsp;сроки у&nbsp;каждой свои.</p>
   </div>
@@ -713,11 +795,11 @@
   <div class="wrap">
     <h2>Разберём твою ситуацию на&nbsp;<span class="grad-text">карьерной консультации</span></h2>
     <ol class="steps3">
-      <li><div class="st-head"><i>📝</i><span>Шаг 1</span></div><p>Кликаешь на&nbsp;кнопку и&nbsp;попадаешь в&nbsp;личный чат со&nbsp;мной</p></li>
-      <li><div class="st-head"><i>🗓️</i><span>Шаг 2</span></div><p>Согласовываем удобное время для&nbsp;проведения созвона, можно вечером или в&nbsp;выходной</p></li>
-      <li><div class="st-head"><i>💬</i><span>Шаг 3</span></div><p class="st-title">На&nbsp;созвоне ты&nbsp;получишь:</p><ul class="st-list"><li><b>понимание, какие твои навыки уже подходят</b> для&nbsp;работы <span class="grad-text">AI&nbsp;бизнес&#8209;ассистента</span>, даже если ты&nbsp;никогда им не&nbsp;работала</li><li><b>список вакансий</b>, на&nbsp;которые ты&nbsp;сможешь откликнуться после обучения</li><li><b>лучшие условия</b>, чтобы пройти этот путь вместе со&nbsp;мной и&nbsp;моей командой на&nbsp;сопровождении <span class="grad-text">AI&nbsp;бизнес&#8209;ассистент</span></li></ul></li>
+      <li><div class="st-head"><i>📝</i><span>Шаг 1</span></div><p>Нажимаешь на&nbsp;кнопку и&nbsp;попадаешь в&nbsp;личный чат со&nbsp;мной</p></li>
+      <li><div class="st-head"><i>✍️</i><span>Шаг 2</span></div><p>Пишешь слово «Разбор»</p></li>
+      <li><div class="st-head"><i>💬</i><span>Шаг 3</span></div><p>В&nbsp;переписке разбираем, с&nbsp;какого шага тебе стартовать, сколько и&nbsp;когда ты&nbsp;сможешь зарабатывать, отвечаю про обучение, условия и&nbsp;стоимость и&nbsp;честно говорю, подходит&nbsp;ли тебе это</p></li>
     </ol>
-    <div class="prof-cta"><div class="cta-in"><a class="btn" href="https://t.me/m/k4XJcvEnMGY1" target="_blank" rel="noopener">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a></div></div>
+    <div class="prof-cta"><div class="cta-in"><a data-goal="consult_telegram" class="btn" href="https://t.me/m/k4XJcvEnMGY1" target="_blank" rel="noopener">Записаться на&nbsp;карьерную <br class="m-br">консультацию</a></div><p class="consult-note">10&nbsp;свободных мест в&nbsp;неделю, консультации веду сама</p></div>
   </div>
 </section>
 
@@ -732,13 +814,55 @@
       <details><summary>Нужно ли платить за&nbsp;сервисы?</summary><p>Для поиска через базу предпринимателей понадобится подписка на&nbsp;ChatGPT, её ученицы оплачивают сами. Чаще всего хватает одного месяца подписки, чтобы найти проект.</p></details>
       <details><summary>Нужен ли ноутбук?</summary><p>Да, нужен ноутбук или&nbsp;компьютер, подойдёт простой.</p></details>
       <details><summary>Можно ли платить частями?</summary><p>Да, оплату можно разделить на&nbsp;части. Подробности расскажу на&nbsp;консультации.</p></details>
+      <details><summary>Сколько времени нужно на&nbsp;учёбу?</summary><p>1&#8209;1,5&nbsp;часа в&nbsp;день и&nbsp;одна практическая работа в&nbsp;неделю. Занимаешься, когда удобно.</p></details>
+      <details><summary>Когда будут первые деньги?</summary><p>Уже на&nbsp;предобучении можно попробовать разовые задачи. На&nbsp;постоянные проекты начинаем откликаться с&nbsp;середины 4&#8209;й недели.</p></details>
+      <details><summary>Не&nbsp;заменит ли меня нейросеть?</summary><p>Нет. Нейросеть не&nbsp;договаривается и&nbsp;не&nbsp;пишет людям за&nbsp;тебя, а&nbsp;предпринимателю нужен человек, который понимает с&nbsp;полуслова.</p></details>
+      <details><summary>Надо весь день сидеть на&nbsp;связи?</summary><p>Нет. Задачи занимают 3&#8209;4&nbsp;часа, на&nbsp;сообщения руководителя отвечаешь в&nbsp;течение дня.</p></details>
+      <details><summary>А&nbsp;вдруг я не&nbsp;найду руководителя?</summary><p>В&nbsp;программе есть отдельный этап поиска: база предпринимателей, 40&nbsp;чатов с&nbsp;вакансиями, рассылка через ChatGPT и&nbsp;подготовка к&nbsp;собеседованию.</p></details>
+      <details><summary>Как мне будут платить и&nbsp;не&nbsp;обманут ли?</summary><p>Платит предприниматель, с&nbsp;которым ты&nbsp;работаешь. Обычно это не&nbsp;трудовой договор: ты&nbsp;оформляешь самозанятость в&nbsp;приложении «Мой налог», вы&nbsp;заключаете договор на&nbsp;услуги, и&nbsp;на&nbsp;каждую оплату ты&nbsp;отправляешь чек. До&nbsp;начала работы письменно договоритесь о&nbsp;задачах, сумме и&nbsp;дате оплаты. Про оформление и&nbsp;безопасность на&nbsp;удалёнке я рассказываю на&nbsp;обучении.</p></details>
     </div>
   </div>
 </section>
 
 <footer class="foot"><div class="wrap">
-  <p>AI&nbsp;бизнес&#8209;ассистент, Екатерина Полоз</p>
+  <p>Бизнес&#8209;ассистент, Екатерина Полоз</p>
   <p class="foot-links"><span>Оферта</span><span>Политика конфиденциальности</span><span>Согласие на&nbsp;обработку данных</span></p>
 </div></footer>
+<script>
+/* ===== Настройки страницы ===== */
+var CONFIG = {
+  // Счётчик Яндекс.Метрики (число). Пусто: счётчик не подключается.
+  metrikaId: ''
+};
+
+/* ===== Метки и события (как на странице с видео) ===== */
+(function () {
+  var KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'src'];
+  var store = {};
+  try { store = JSON.parse(sessionStorage.getItem('poloz_labels') || '{}'); } catch (e) {}
+  var q = new URLSearchParams(location.search);
+  KEYS.forEach(function (k) { if (q.get(k)) store[k] = q.get(k).slice(0, 80); });
+  try { sessionStorage.setItem('poloz_labels', JSON.stringify(store)); } catch (e) {}
+
+  // Яндекс.Метрика: подключается, только если указан номер счётчика
+  if (CONFIG.metrikaId) {
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+      m[i].l = 1 * new Date();
+      k = e.createElement(t); a = e.getElementsByTagName(t)[0]; k.async = 1; k.src = r; a.parentNode.insertBefore(k, a);
+    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js', 'ym');
+    ym(CONFIG.metrikaId, 'init', { clickmap: true, trackLinks: true, accurateTrackBounce: true, params: store });
+  }
+
+  // события: клики по элементам с data-goal
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest('[data-goal]');
+    if (!el) return;
+    var goal = el.getAttribute('data-goal');
+    if (window.ym && CONFIG.metrikaId) ym(CONFIG.metrikaId, 'reachGoal', goal, store);
+    if (window.dataLayer) window.dataLayer.push({ event: goal, labels: store });
+  });
+})();
+</script>
 </body>
 </html>

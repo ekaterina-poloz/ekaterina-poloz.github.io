@@ -9,11 +9,21 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="Видео-обзор профессии онлайн-ассистента — Катя Полоз">
-<meta property="og:description" content="Шаг 1: посмотрите видео. Шаг 2: запишитесь на бесплатную карьерную консультацию.">
+<meta property="og:description" content="Шаг 1: посмотри видео. Шаг 2: запишись на бесплатную карьерную консультацию.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
+<style>
+  /* цвета как на главной (общий site.css не меняем: он нужен и странице lm/) */
+  :root { --blue: #bc434b; --sky: #bc434b; --teal: #c64f57; --grad: linear-gradient(90deg, #93303a 0%, #bc434b 52%, #c64f57 100%); }
+  mark { background: linear-gradient(transparent 60%, rgba(188, 67, 75, 0.24) 60%, rgba(188, 67, 75, 0.24) 92%, transparent 92%); }
+  .step .sub b { background: linear-gradient(transparent 62%, rgba(188, 67, 75, 0.18) 62%); }
+  .checks li::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23bc434b' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E"); }
+  .gift-how { margin-top: 8px; font-size: 15px; line-height: 1.45; color: var(--text); text-wrap: pretty; }
+  .gift-how a { color: var(--blue); text-underline-offset: 2px; }
+  .gift { border-color: rgba(188, 67, 75, 0.24); background: linear-gradient(135deg, rgba(188, 67, 75, 0.06) 0%, rgba(198, 79, 87, 0.14) 100%); }
+</style>
 </head>
 <body>
 
@@ -21,7 +31,7 @@
   <div class="wrap">
     <p class="kicker">Катя Полоз, бизнес-ассистент и&nbsp;бизнес-координатор</p>
     <h1>Видео-обзор профессии <span class="grad-text">онлайн-ассистента</span></h1>
-    <p class="lead">В&nbsp;этом видео я&nbsp;разбираю профессию бизнес-ассистента: <mark>как освоить её с&nbsp;нуля и&nbsp;выйти на&nbsp;стабильный доход от&nbsp;70.000&nbsp;рублей за&nbsp;2&nbsp;месяца</mark>, без восьмичасового рабочего дня и&nbsp;с&nbsp;возможностью совмещать с&nbsp;декретом или учёбой, как это делаю я.</p>
+    <p class="lead">В&nbsp;этом видео я&nbsp;разбираю профессию бизнес-ассистента: <mark>как освоить её с&nbsp;нуля и&nbsp;выйти на&nbsp;первые 50.000&nbsp;рублей в&nbsp;месяц</mark>, без восьмичасового рабочего дня и&nbsp;с&nbsp;возможностью совмещать с&nbsp;декретом или учёбой, как это делаю я.</p>
   </div>
 </header>
 
@@ -30,7 +40,7 @@
   <!-- ШАГ 1: видео -->
   <section class="step" id="step1">
     <span class="step-label"><i>1</i> Шаг 1</span>
-    <h2>Посмотрите видео</h2>
+    <h2>Посмотри видео</h2>
 
     <div class="player">
       <!-- Сейчас видео из VK Видео. Когда видео будет в Kinescope, заменить src на embed-ссылку Kinescope. -->
@@ -43,62 +53,58 @@
         allowfullscreen></iframe>
     </div>
 
+    <div class="gift">
+      <div class="gift-head">
+        <span class="gift-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12"/><path d="M12 8C10.5 4.5 7 4 7 6.2 7 8 9 8 12 8zM12 8c1.5-3.5 5-4 5-1.8C17 8 15 8 12 8z"/></svg>
+        </span>
+        <span class="gift-label">Бонус за&nbsp;просмотр до&nbsp;конца</span>
+      </div>
+      <p class="gift-title">Статья «6&nbsp;способов, как может зарабатывать бизнес-ассистент, совмещая работу с&nbsp;декретом или учёбой»</p>
+      <p class="gift-how">Досмотри видео до&nbsp;конца и&nbsp;<a href="https://t.me/katshr" data-goal="bonus_dm" rel="noopener">напиши мне в&nbsp;личку</a>, пришлю статью.</p>
+    </div>
+
     <a class="to-step2" href="#step2" data-goal="after_video_to_step2">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
-      <span class="t"><b>Посмотрели видео?</b><em>Следующий шаг: записывайтесь на&nbsp;бесплатную карьерную консультацию.</em></span>
+      <span class="t"><b>Посмотрела видео?</b><em>Следующий шаг: записывайся на&nbsp;бесплатную карьерную консультацию.</em></span>
     </a>
   </section>
 
   <!-- ШАГ 2: заявка -->
   <section class="step" id="step2">
     <span class="step-label"><i>2</i> Шаг 2</span>
-    <h2>Запишитесь на бесплатную <span class="grad-text">карьерную консультацию</span></h2>
-    <p class="sub">Это тот самый бесплатный разбор, о&nbsp;котором я&nbsp;говорю в&nbsp;конце видео. Мы разберём вашу ситуацию и&nbsp;<b>посмотрим, как именно вам стать бизнес-ассистентом</b>.</p>
+    <h2>Запишись на бесплатную <span class="grad-text">карьерную консультацию</span></h2>
+    <p class="sub">Это тот самый бесплатный разбор, о&nbsp;котором я&nbsp;говорю в&nbsp;конце видео. Мы разберём твою ситуацию и&nbsp;<b>посмотрим, как именно тебе стать бизнес-ассистентом</b>.</p>
 
     <ul class="tags" aria-label="Формат консультации">
       <li>Бесплатно</li>
-      <li>Zoom</li>
-      <li>30–40&nbsp;минут</li>
-      <li>Можно без&nbsp;камеры</li>
+      <li>В&nbsp;переписке</li>
     </ul>
 
     <div class="next">
-      <h3>Как всё пройдёт</h3>
+      <h3>Как всё пройдёт?</h3>
       <ol>
         <li>
-          <b>Вы нажимаете на&nbsp;кнопку</b>
-          <span>Попадаете в&nbsp;личный чат со&nbsp;мной в&nbsp;Telegram.</span>
+          <b>Нажимаешь на&nbsp;кнопку</b>
+          <span>Попадаешь в&nbsp;личный чат со&nbsp;мной в&nbsp;Telegram.</span>
         </li>
         <li>
-          <b>Согласовываем время созвона</b>
-          <span>Выберем удобное для вас время: можно вечером или в&nbsp;выходной.</span>
+          <b>Пишешь слово «Разбор»</b>
         </li>
         <li>
-          <b>Созваниваемся, и&nbsp;вы получаете:</b>
+          <b>В&nbsp;переписке разбираем, и&nbsp;ты получаешь:</b>
           <ul class="checks">
-            <li><b>понимание, какие ваши навыки уже подходят</b> для работы бизнес-ассистента, даже если вы никогда им не&nbsp;работали</li>
-            <li><b>список вакансий</b>, на&nbsp;которые сможете откликнуться после обучения</li>
-            <li><b>расчёт, сколько вы сможете зарабатывать</b> уже через месяц после обучения</li>
-            <li><b>план, что и&nbsp;как сделать, чтобы выйти на&nbsp;150.000₽</b> в&nbsp;месяц</li>
+            <li><b>понимание, какие твои навыки уже подходят</b> для работы бизнес-ассистента, даже если ты никогда им не&nbsp;работала</li>
+            <li><b>список вакансий</b>, на&nbsp;которые сможешь откликнуться после обучения</li>
             <li><b>лучшие условия и&nbsp;цены</b>, чтобы пройти этот путь вместе со&nbsp;мной и&nbsp;моей командой</li>
           </ul>
         </li>
       </ol>
     </div>
 
-    <div class="gift">
-      <div class="gift-head">
-        <span class="gift-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12"/><path d="M12 8C10.5 4.5 7 4 7 6.2 7 8 9 8 12 8zM12 8c1.5-3.5 5-4 5-1.8C17 8 15 8 12 8z"/></svg>
-        </span>
-        <span class="gift-label">Подарок на консультации</span>
-      </div>
-      <p class="gift-title">Статья «6&nbsp;способов, как может зарабатывать бизнес-ассистент, совмещая работу с&nbsp;декретом или учёбой»</p>
-    </div>
-
     <div class="cta">
       <a class="btn" id="apply" href="https://t.me/katshr" data-goal="step2_click" rel="noopener">Записаться на карьерную консультацию</a>
-      <p class="cta-note">Кнопка не&nbsp;сработала? Напишите мне в&nbsp;Telegram <a href="https://t.me/katshr" id="apply-fallback" data-goal="step2_fallback" rel="noopener">@katshr</a> слово&nbsp;«Разбор».</p>
+      <p class="cta-note">Кнопка не&nbsp;сработала? Напиши мне в&nbsp;Telegram <a href="https://t.me/katshr" id="apply-fallback" data-goal="step2_fallback" rel="noopener">@katshr</a> слово&nbsp;«Разбор».</p>
     </div>
   </section>
 
