@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Оплата: тариф «С наставницей» — Катя Полоз</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#eee;--card:#fff;--ink:#0b0b0b;--text:#4a4a4a;--muted:#666;--line:#e2e2e2;--accent:#bc434b;--accent-ink:#a8353d;
+    --grad:linear-gradient(90deg,#93303a 0%,#bc434b 52%,#c64f57 100%);--grad-light:linear-gradient(90deg,#d9606a 0%,#e87c83 52%,#f4a3a7 100%)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--bg)}
+  body{font-family:"Inter Tight",system-ui,-apple-system,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.45}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+  .hero{background:#000;color:#fff;border-radius:0 0 32px 32px;padding:20px 0 40px}
+  .pills{display:flex;flex-wrap:nowrap;gap:.45em;font-size:min(15px,calc((100vw - 32px) / 27))}
+  .pill{background:#1c1c1e;border-radius:999px;padding:.72em 1em;color:rgba(255,255,255,.65);line-height:1.3;white-space:nowrap}
+  .pill b{margin-left:.25em;color:#fff;font-weight:600}
+  h1{margin-top:32px;font-size:clamp(34px,6vw,64px);line-height:1.02;font-weight:600;letter-spacing:-.05em;text-wrap:balance}
+  h1 span{background:var(--grad-light);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tariff{display:inline-block;margin-top:18px;padding:10px 18px;border-radius:999px;background:var(--grad);font-weight:700;font-size:16px}
+  .lead{margin-top:16px;max-width:640px;font-size:clamp(17px,1.6vw,20px);color:rgba(255,255,255,.72);text-wrap:pretty}
+  .main{display:grid;gap:12px;margin-top:16px}
+  .card{background:var(--card);border-radius:28px;padding:26px 22px}
+  h2{font-size:clamp(24px,2.6vw,32px);line-height:1.1;font-weight:600;letter-spacing:-.04em}
+  .inc{margin-top:18px;list-style:none}
+  .inc li{padding:14px 0;border-top:1px solid var(--line);display:grid;gap:2px;text-wrap:pretty}
+  .inc li:first-child{border-top:0;padding-top:4px}
+  .inc b{font-size:18px;font-weight:600;letter-spacing:-.02em}
+  .inc span{font-size:15px;color:var(--text)}
+  .inc li.plus{border:2px solid transparent;margin-bottom:8px;padding:16px 18px;border-radius:18px;background:linear-gradient(#fff,#fff) padding-box,var(--grad) border-box}
+  .inc li.sep{border:0;padding:10px 0 2px}
+  .inc li.sep b{font-size:15px;color:var(--text)}
+  .side{display:grid;gap:12px;align-content:start}
+  .dates{margin-top:18px;padding:16px;border-radius:18px;background:var(--bg);font-size:15px;color:var(--text)}
+  .dates b{color:var(--ink);font-weight:600}
+  .price-v{display:block;margin-top:16px;font-size:clamp(36px,4.4vw,52px);font-weight:700;letter-spacing:-.05em;line-height:1}
+  .price-n{margin-top:8px;font-size:14px;color:var(--muted)}
+  form{margin-top:22px;display:grid;gap:12px}
+  label.f span{display:block;font-size:14px;font-weight:500;margin-bottom:6px}
+  label.f span i{font-style:normal;color:var(--muted);font-weight:400}
+  input[type=text],input[type=email],input[type=tel]{width:100%;font:inherit;font-size:17px;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:#fafafa;color:var(--ink)}
+  input:focus-visible{outline:2px solid var(--ink);outline-offset:1px;background:#fff}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+  .chk{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;font-size:14px;color:var(--text);cursor:pointer}
+  .chk input{width:20px;height:20px;margin-top:1px;accent-color:var(--accent-ink);cursor:pointer}
+  .chk a{color:var(--ink);text-underline-offset:2px}
+  .err{display:none;font-size:14px;color:var(--accent-ink);font-weight:500}
+  .err.on{display:block}
+  .how{padding:18px;border-radius:18px;border:2px solid var(--accent);background:#fbeced;font-size:15px}
+  .how b{font-size:17px}
+  .how ol{margin-top:10px;padding-left:20px;display:grid;gap:6px}
+  .how .sum{display:block;margin-top:2px;font-size:28px;font-weight:700;letter-spacing:-.03em;color:var(--accent-ink)}
+  .btn{margin-top:6px;width:100%;border:0;cursor:pointer;font:inherit;font-size:18px;font-weight:700;text-transform:uppercase;color:#fff;background:var(--grad);border-radius:20px;padding:22px 20px}
+  .btn:hover{filter:brightness(1.07)}
+  .fine{margin-top:14px;font-size:13px;line-height:1.5;color:var(--muted)}
+  .fine a{color:var(--text)}
+  footer{margin-top:40px;background:#000;color:#fff;padding:40px 0 48px;border-radius:32px 32px 0 0}
+  .f-name{font-size:22px;font-weight:600;letter-spacing:-.03em}
+  .f-name span{display:block;font-size:15px;font-weight:400;color:rgba(255,255,255,.65);margin-top:4px;letter-spacing:0}
+  .f-tg{margin-top:14px;font-size:15px;color:rgba(255,255,255,.78)}
+  .f-bottom{margin-top:24px;padding-top:24px;border-top:1px solid #262626;display:grid;gap:10px;font-size:13px;line-height:1.6;color:rgba(255,255,255,.62)}
+  .f-bottom a,.f-tg a{text-decoration:underline;text-underline-offset:3px}
+  .f-docs{display:flex;flex-wrap:wrap;gap:6px 18px}
+  .f-bottom a:hover{color:#fff}
+  @media (min-width:900px){
+    .hero{padding:28px 0 56px}
+    .pills{gap:10px;font-size:15px}
+    .pill{padding:13px 20px}
+    .main{grid-template-columns:minmax(0,1fr) 440px;gap:16px;align-items:start;margin-top:20px}
+    .card{padding:36px 34px}
+  }
+  @media (min-width:900px) and (min-height:1120px){ .side{position:sticky;top:16px} }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="pills"><div class="pill">Старт:<b>17&nbsp;января</b></div><div class="pill">Срок:<b>6&nbsp;недель + предобучение</b></div></div>
+    <h1>Принять участие в&nbsp;сопровождении <span>от&nbsp;Кати Полоз</span></h1>
+    <p class="tariff">Тариф «С наставницей»</p>
+    <p class="lead">Всё обучение, а&nbsp;задания проверяет и&nbsp;отвечает на&nbsp;вопросы наставница.</p>
+  </div>
+</header>
+
+<main class="wrap main">
+  <section class="card">
+    <h2>Что входит</h2>
+    <ul class="inc"><li><b>Первые деньги ещё до&nbsp;старта</b><span>За неделю предобучения пробуешь разовые задачи и&nbsp;можешь заработать первые 2-3 тысячи.</span></li><li><b>Профессия за&nbsp;6&nbsp;недель</b><span>Научишься наводить порядок в&nbsp;делах руководителя, собирать отчёты и&nbsp;дашборды, брать на&nbsp;себя команду, подрядчиков и&nbsp;поездки.</span></li><li><b>Нейросети, которые делают часть работы за&nbsp;тебя</b><span>С&nbsp;нуля настраиваешь их вместе с&nbsp;приглашёнными экспертами и&nbsp;понимаешь, что им можно отдать.</span></li><li><b>Портфолио, которое не&nbsp;стыдно отправить</b><span>6&nbsp;работ, сделанных во время обучения. Опыт ассистентом для этого не&nbsp;нужен.</span></li><li><b>Резюме по&nbsp;моему шаблону</b><span>Соберём в&nbsp;него твой прошлый опыт и&nbsp;то, что ты наработала на&nbsp;обучении.</span></li><li><b>Знаешь, где взять проект</b><span>Получаешь базу предпринимателей и&nbsp;40&nbsp;телеграм-чатов с&nbsp;вакансиями. Учишься откликаться на&nbsp;hh.ru и&nbsp;писать предпринимателям напрямую.</span></li><li><b>Наставница на&nbsp;всё обучение</b><span>Моя ученица. Проверяет твои задания и&nbsp;отвечает на&nbsp;вопросы в&nbsp;чате, пока ты учишься в&nbsp;мини-группе.</span></li><li><b>Всё остаётся у&nbsp;тебя</b><span>Уроки навсегда, записи моих разборов, ответы на&nbsp;вопросы учениц и&nbsp;уроки про сайты, дизайн и&nbsp;воронки.</span></li></ul>
+    <p class="dates"><b>Срок:</b> старт потока 17&nbsp;января, 6&nbsp;недель, до&nbsp;старта неделя предобучения. Онлайн в&nbsp;Telegram. Все уроки остаются у&nbsp;тебя навсегда. Для лиц старше 18&nbsp;лет.</p>
+  </section>
+
+  <div class="side">
+  <section class="card">
+    <h2>Оформить участие</h2>
+    <span class="price-v">49.000₽</span>
+    <p class="price-n">Тариф «С наставницей». Оплата подтверждается чеком.</p>
+
+    <form id="pay-form" novalidate>
+      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="f"><span>Имя и&nbsp;фамилия</span><input type="text" name="fio" autocomplete="name" maxlength="100"></label>
+      <label class="f"><span>Электронная почта <i>— на&nbsp;неё придёт чек</i></span><input type="email" name="email" autocomplete="email" maxlength="100"></label>
+      <label class="f"><span>Телефон</span><input type="tel" name="phone" autocomplete="tel" placeholder="+7" maxlength="30"></label>
+      <label class="f"><span>Telegram <i>— необязательно</i></span><input type="text" name="telegram" placeholder="@username" maxlength="64"></label>
+      <label class="chk"><input type="checkbox" name="offer"><span>Мне есть 18&nbsp;лет. Я ознакомлена и&nbsp;согласна с&nbsp;<a href="../../oferta.html" target="_blank">публичной офертой</a> и&nbsp;приложениями к&nbsp;ней, включая порядок возврата</span></label>
+      <label class="chk"><input type="checkbox" name="pd"><span>Даю <a href="../../soglasie.html" target="_blank">согласие на&nbsp;обработку персональных данных</a> на&nbsp;условиях <a href="../../politika.html" target="_blank">политики обработки персональных данных</a></span></label>
+      <label class="chk"><input type="checkbox" name="ads"><span>Согласна получать <a href="../../rassylka.html" target="_blank">рекламные и&nbsp;информационные сообщения</a> — необязательно</span></label>
+      <div class="how"><b>Важно: сумму на&nbsp;странице оплаты вписываешь сама</b>
+        <ol><li>Нажми «Перейти к&nbsp;оплате»</li><li>В&nbsp;поле суммы впиши цифрами<span class="sum">49000</span></li><li>Проверь сумму и&nbsp;оплати</li></ol></div>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn" type="submit">Перейти к&nbsp;оплате</button>
+    </form>
+    <p class="fine">Нажимая кнопку, ты&nbsp;оформляешь заказ на&nbsp;условиях <a href="../../oferta.html" target="_blank">оферты</a>. Оплата проходит на&nbsp;странице polozassist.payform.ru. Есть банковская рассрочка без процентов до&nbsp;12&nbsp;месяцев, решение и&nbsp;условия определяет банк.</p>
+  </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="f-name">Екатерина Полоз<span>Сопровождение для бизнес-ассистентов</span></p>
+    <p class="f-tg">Написать мне в&nbsp;Telegram: <a href="https://t.me/katshr" target="_blank" rel="noopener">@katshr</a></p>
+    <div class="f-bottom">
+      <p>Услуги оказывает Полоз Екатерина Андреевна, самозанятая, плательщик налога на&nbsp;профессиональный доход · ИНН&nbsp;380585297330 · г.&nbsp;Иркутск · <a href="mailto:kkatshr@gmail.com">kkatshr@gmail.com</a></p>
+      <p class="f-docs"><a href="../../oferta.html">Публичная оферта</a><a href="../../politika.html">Политика обработки персональных данных</a><a href="../../soglasie.html">Согласие на&nbsp;обработку персональных данных</a><a href="../../rassylka.html">Согласие на&nbsp;рассылку</a></p>
+      <p>Результаты и&nbsp;сроки у&nbsp;каждой свои.</p>
+      <p>© Екатерина Полоз, 2026</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Ссылка на оплату этого тарифа
+  const PAY_URL = "https://polozassist.payform.ru";
+  // Адрес веб-приложения Google, которое дописывает заявку в таблицу
+  const LEADS_URL = "https://script.google.com/macros/s/AKfycbw-nDuOgOB4L8GDUIAgqxScHODrGG05SBv9PDnLH44fa3i-ax3pO0zbDpDFT15dT1u6DA/exec";
+  const TARIFF = "С наставницей";
+
+  const f = document.getElementById('pay-form'), err = document.getElementById('err');
+  const show = html => { err.innerHTML = html; err.classList.add('on'); };
+  const TG = '<a href="https://t.me/katshr" target="_blank" rel="noopener">@katshr</a>';
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const v = n => f.elements[n].value.trim();
+    const msgs = [];
+    if (!v('fio')) msgs.push('укажи имя');
+    if (!v('email') || !f.elements.email.validity.valid) msgs.push('проверь почту');
+    if (v('phone').replace(/\D/g, '').length < 10) msgs.push('проверь телефон');
+    if (!f.elements.offer.checked) msgs.push('прими условия оферты');
+    if (!f.elements.pd.checked) msgs.push('дай согласие на обработку данных');
+    if (msgs.length) { show('Чтобы продолжить: ' + msgs.join(', ') + '.'); return; }
+    err.classList.remove('on');
+    // заявка уходит в таблицу, затем переход на оплату
+    if (LEADS_URL) {
+      const body = JSON.stringify({ tariff: TARIFF, name: v('fio'), email: v('email'), phone: v('phone'), telegram: v('telegram'),
+        offer: f.elements.offer.checked, pd: f.elements.pd.checked, ads: f.elements.ads.checked,
+        page: location.pathname, docs: '04.12.2026', hp: f.elements.website.value });
+      try { fetch(LEADS_URL, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body }); } catch (_) {}
+    }
+    if (PAY_URL) { setTimeout(() => { location.href = PAY_URL; }, 350); return; }
+    show((LEADS_URL ? 'Заявка получена. ' : '') + 'Оплата скоро откроется, напиши мне в Telegram: ' + TG);
+  });
+</script>
+</body>
+</html>
