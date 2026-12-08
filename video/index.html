@@ -88,8 +88,8 @@
     </div>
 
     <div class="cta">
-      <a class="btn" id="apply" href="https://t.me/katshr" data-goal="step2_click" rel="noopener">Записаться на карьерную консультацию</a>
-      <p class="cta-note">Кнопка не&nbsp;сработала? Напиши мне в&nbsp;Telegram <a href="https://t.me/katshr" id="apply-fallback" data-goal="step2_fallback" rel="noopener">@katshr</a> слово&nbsp;«Разбор».</p>
+      <a class="btn" id="apply" href="https://t.me/m/k4XJcvEnMGY1" data-goal="step2_click" rel="noopener">Записаться на карьерную консультацию</a>
+      <p class="cta-note">Кнопка не&nbsp;сработала? <a href="https://t.me/m/k4XJcvEnMGY1" id="apply-fallback" data-goal="step2_fallback" rel="noopener">Открой чат по&nbsp;этой ссылке</a> и&nbsp;напиши слово&nbsp;«Разбор».</p>
     </div>
   </section>
 
@@ -111,12 +111,6 @@
 <script>
 /* ===== Настройки страницы ===== */
 var CONFIG = {
-  // Telegram-аккаунт эксперта, куда уходит заявка
-  telegram: 'katshr',
-  // Готовое сообщение. Слово «Разбор» стоит первым (так сказано в конце видео).
-  message: 'Разбор. Хочу записаться на бесплатную карьерную консультацию.',
-  // Добавлять метку источника в конец сообщения (менеджер увидит, откуда человек), true/false
-  labelInMessage: true,
   // Счётчик Яндекс.Метрики (число). Пусто: счётчик не подключается.
   metrikaId: ''
 };
@@ -131,22 +125,6 @@ var CONFIG = {
   var q = new URLSearchParams(location.search);
   KEYS.forEach(function (k) { if (q.get(k)) store[k] = q.get(k).slice(0, 80); });
   try { sessionStorage.setItem('poloz_labels', JSON.stringify(store)); } catch (e) {}
-
-  // короткий код: src (из бота) или источник_канал_материал из UTM
-  var label = store.src ||
-    [store.utm_source, store.utm_medium, store.utm_content].filter(Boolean).join('_');
-  label = label.replace(/[^A-Za-z0-9_\-]/g, '').slice(0, 64);
-
-  // ссылка на личный чат с готовым сообщением
-  var text = CONFIG.message;
-  if (CONFIG.labelInMessage && label) text += ' [' + label + ']';
-  var url = 'https://t.me/' + CONFIG.telegram + '?text=' + encodeURIComponent(text);
-  ['apply', 'apply-fallback'].forEach(function (id) {
-    var el = document.getElementById(id);
-    if (el) el.href = url;
-  });
-  var preview = document.getElementById('msg-preview');
-  if (preview) preview.textContent = text;
 
   // Яндекс.Метрика: подключается, только если указан номер счётчика
   if (CONFIG.metrikaId) {
